@@ -1,10 +1,31 @@
-# Afterlife
+<p align="center"><img src="web/public/brand/logo.svg" width="180" alt="Afterlife" /></p>
+<h1 align="center">Afterlife</h1>
+<p align="center"><b>Good ideas deserve an afterlife.</b><br/><sub>Discover projects → inspect public evidence → find builders → prepare introductions</sub></p>
 
-**Good ideas deserve an afterlife.**
+Afterlife is a searchable archive of London hackathon projects and the people behind them. The bundled archive contains 300 projects drawn from public Devpost write-ups, team profiles, linked repositories and activity signals. Explore it in a 3D map or a browsable list, then follow the original sources.
 
-Afterlife is a searchable archive of London hackathon projects and the people behind them. Explore what was built, follow the public evidence of what happened after the event, and find earlier work worth learning from or taking further.
+<p align="center"><img src="pitch-deck/assets/afterlife-map.png" width="100%" alt="Afterlife project map" /></p>
 
-The bundled archive contains 300 projects. It combines Devpost write-ups, public team profiles, linked GitHub repositories, and activity signals in an interactive 3D map and a browsable list.
+## ▍How it works
+
+```mermaid
+flowchart LR
+    A["Public project write-ups<br/>and repository links"] --> B["Bundled archive<br/>data/projects.json"]
+    B --> C["Next.js workspace<br/>list + Three.js map"]
+    B --> D["Optional Cognee<br/>relationship retrieval"]
+    D --> E["OpenAI grounded summaries<br/>and semantic fallback"]
+    E --> F["Source-linked search<br/>and introduction drafts"]
+    C --> G["Supabase reads / GitHub<br/>ownership verification"]
+```
+
+| Boundary | What to know |
+| --- | --- |
+| **Public archive** | Projects, briefs and map lenses use committed snapshots; activity signals are dated. |
+| **Research** | Optional retrieval and summaries report their provenance. The original source links remain available. |
+| **Introductions** | Drafts are reviewable and are never sent automatically. |
+| **Deployment** | Archive browsing works without credentials; workspace and AI features have local-hosting limits described below. |
+
+---
 
 ## What you can do
 
