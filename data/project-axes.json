@@ -72,7 +72,8 @@
         "consumer": 1
       },
       "rationale": "Generated elevator adventures integrate existing models; the repository has no stars or post-event commits and business intent is unclear.",
-      "confidence": 0.88
+      "confidence": 0.88,
+      "input_hash": "99670584094d8180ae32e2def8b296062398cfda4fb24dd5f1b05dda1244a0bb"
     },
     {
       "id": "devpost:world-model-pro-max",
@@ -88,7 +89,8 @@
         "consumer": 0.3
       },
       "rationale": "Driving simulation targets transferable robotics lessons, but technical novelty is unclear and the repository shows no momentum.",
-      "confidence": 0.7
+      "confidence": 0.7,
+      "input_hash": "5fe6eca458b4594c60f8fe984d8b47e6bada4ca8eb81712a3fe8820070e073e2"
     },
     {
       "id": "devpost:anything-play",
@@ -104,7 +106,8 @@
         "consumer": 1
       },
       "rationale": "Golem combines deterministic game rules with generated visuals and voice edits, with no repository evidence or explicit business intent.",
-      "confidence": 0.83
+      "confidence": 0.83,
+      "input_hash": "e9ac0716553ddec39a6acf3310cabe69bf720a1b1b4fa235c798d5a0eaa2e8d1"
     },
     {
       "id": "devpost:hazardlab",
@@ -120,7 +123,8 @@
         "consumer": 1
       },
       "rationale": "A personal photo journal uses existing depth and world models, with no supplied repository evidence.",
-      "confidence": 0.82
+      "confidence": 0.82,
+      "input_hash": "56eb5b67c398036d868a2f0ecf26673dbccd4ebb999dcf59f44874f210f8be7e"
     },
     {
       "id": "devpost:roomshift-ai",
@@ -136,7 +140,8 @@
         "consumer": 1
       },
       "rationale": "AI furniture previews explicitly support online product shopping, but the repository has no stars or post-event commits.",
-      "confidence": 0.87
+      "confidence": 0.87,
+      "input_hash": "6703c52c8d20e75e57a01c442c484849536cd70b8fe493ef874ec07a1b0871d4"
     },
     {
       "id": "devpost:gpt-h3",
@@ -152,7 +157,8 @@
         "consumer": 0
       },
       "rationale": "A frozen video backbone feeds a 255M-parameter robot action policy, while one star and no subsequent commits indicate minimal momentum.",
-      "confidence": 0.94
+      "confidence": 0.94,
+      "input_hash": "879a9df6efc675bb1442b1edbbed7631bb4927f44c99dfc0d79974cb6a058812"
     },
     {
       "id": "devpost:skopos-ei7kxz",
@@ -168,7 +174,8 @@
         "consumer": 0
       },
       "rationale": "Physical-environment modeling and adversarial robotics evaluation suggest research depth, but implementation and repository evidence are limited.",
-      "confidence": 0.71
+      "confidence": 0.71,
+      "input_hash": "9530f52490d00041aeb282eac9d28e406b21bee91bc88902623f0e687dab263b"
     },
     {
       "id": "devpost:exposure-hq4avt",
@@ -184,7 +191,8 @@
         "consumer": 1
       },
       "rationale": "The therapist is a horror-game character rather than a clinical tool, and its repository has only one star with no follow-up commits.",
-      "confidence": 0.91
+      "confidence": 0.91,
+      "input_hash": "7e536162b162f69132bf8260f2adb231af8c9831b067c219b2955e572425ab88"
     },
     {
       "id": "devpost:replay-ki5wj0",
@@ -200,7 +208,8 @@
         "consumer": 1
       },
       "rationale": "Multi-angle football reconstruction relies on existing model services and reports limitations, with no stars or post-event commits despite an alive repository.",
-      "confidence": 0.81
+      "confidence": 0.81,
+      "input_hash": "a513165000541f73ff94ff19728e20b5feacc22d599a2bd780acaec7a3f1c0d8"
     },
     {
       "id": "devpost:vibeparty",
@@ -216,7 +225,8 @@
         "consumer": 1
       },
       "rationale": "Browser party games use generated videos, and one post-event commit provides slight repository momentum without explicit commercial intent.",
-      "confidence": 0.9
+      "confidence": 0.9,
+      "input_hash": "fe7c15a3a304ec4d2cfc48b8a7c52fdd806f013e9907d98310ca395988a9754c"
     },
     {
       "id": "devpost:worldgym",
@@ -232,7 +242,8 @@
         "consumer": 0
       },
       "rationale": "Scripted navigation and frame metrics benchmark world-model consistency, but the repository shows no stars or continued commits.",
-      "confidence": 0.91
+      "confidence": 0.91,
+      "input_hash": "27d7dee3f4cf13a03dc67d5b48dff8ae8c2905836bb8b2538327063e5b1fd9b8"
     },
     {
       "id": "devpost:dog-wam",
@@ -248,7 +259,8 @@
         "consumer": 0.2
       },
       "rationale": "Robot-embodiment fine-tuning and collected teleoperation data suggest substantial engineering, though the description is sparse and no repository is supplied.",
-      "confidence": 0.68
+      "confidence": 0.68,
+      "input_hash": "97fe5e9409899662d2c0f07a8995d7f18183708afd2a140a59270930ae7d8c6b"
     },
     {
       "id": "devpost:ignite-academy",
@@ -264,7 +276,8 @@
         "consumer": 0
       },
       "rationale": "Generated firefighter training scenarios target professional readiness, but business intent, simulation validity and repository momentum are unestablished.",
-      "confidence": 0.71
+      "confidence": 0.71,
+      "input_hash": "378ed0e1e78631c8c3f5fb81a77a60647cf62dc232ef625c0431ea4abf0bf8a9"
     },
     {
       "id": "devpost:loop-house",
@@ -280,7 +293,8 @@
         "consumer": 1
       },
       "rationale": "A time-loop game uses live world-model generation, with no explicit business model or repository momentum.",
-      "confidence": 0.9
+      "confidence": 0.9,
+      "input_hash": "650a0c9a2faf075455e33f38759065b59068438a6a1f4a72cb9c5aa23746a892"
     },
     {
       "id": "devpost:emergent-wave-phenomenon-from-jepa-world-models",
@@ -296,7 +310,8 @@
         "consumer": 0
       },
       "rationale": "Training JEPA from scratch on reaction-diffusion dynamics is scientific research, though claimed generalization lacks supplied repository verification.",
-      "confidence": 0.87
+      "confidence": 0.87,
+      "input_hash": "86f4e1b0c56cabb1d25e68179b624015ef57efe8a9ac393a057e1b20733df99c"
     },
     {
       "id": "devpost:atlas-3c0jm6",
@@ -312,7 +327,8 @@
         "consumer": 0.8
       },
       "rationale": "Historical newspapers become interactive educational scenes through Reactor, while repository activity metrics and business intent are missing.",
-      "confidence": 0.81
+      "confidence": 0.81,
+      "input_hash": "87c2609eb98ac63150aad9a8dc4b5317af8a6902490b35954ea86d208e3ea52c"
     },
     {
       "id": "devpost:livable-worlds",
@@ -328,7 +344,8 @@
         "consumer": 0.9
       },
       "rationale": "LLM-guided world models animate artwork for exploration, but historical accuracy is aspirational and no repository momentum is supplied.",
-      "confidence": 0.81
+      "confidence": 0.81,
+      "input_hash": "72c83c3e8e81fe26b64f43651985864dfab76b2ce3b73f45338376a60a906f15"
     },
     {
       "id": "devpost:room-scan-ai-explorable-world-worlds-london-hackathon",
@@ -344,7 +361,8 @@
         "consumer": 0.6
       },
       "rationale": "The tagline describes depth-targeted visual encoding and room reconstruction, but the near-empty description and absent repository limit certainty.",
-      "confidence": 0.5
+      "confidence": 0.5,
+      "input_hash": "3ebf395c06aec27804dc58f88665de14190ac923907b742c2d1ee0011283cdcc"
     },
     {
       "id": "devpost:cities-in-the-past-world-model",
@@ -360,7 +378,8 @@
         "consumer": 0.9
       },
       "rationale": "Archival photo search seeds navigable generated cities, with no stars, follow-up commits or explicit commercial intent.",
-      "confidence": 0.89
+      "confidence": 0.89,
+      "input_hash": "1352963721ef2c1ee1ba136e969c4cb531a65cc901ca8bfc88ebdaad76415f89"
     },
     {
       "id": "devpost:tomedia",
@@ -376,7 +395,8 @@
         "consumer": 0.3
       },
       "rationale": "An editable news-to-visual publishing workspace is described, but AI implementation and business use are unspecified and repository momentum is absent.",
-      "confidence": 0.58
+      "confidence": 0.58,
+      "input_hash": "f3e3b412b50c68e371623da876d5ac60b3a812a35feae023459ff15db4234ce2"
     },
     {
       "id": "devpost:afterimage-begx2k",
@@ -392,7 +412,8 @@
         "consumer": 1
       },
       "rationale": "A deterministic state machine stabilizes a generated time-loop boss game, with no supplied repository or commercial evidence.",
-      "confidence": 0.86
+      "confidence": 0.86,
+      "input_hash": "13594cb11ee5760a6b60d48e578640a050d5db3d229e5ca114f1654c46734de3"
     },
     {
       "id": "devpost:slopshop",
@@ -408,7 +429,8 @@
         "consumer": 1
       },
       "rationale": "AI-hosted outfit shopping explicitly targets purchases and future business checkout, but no repository or implemented checkout evidence is supplied.",
-      "confidence": 0.9
+      "confidence": 0.9,
+      "input_hash": "b66b7e73ce17d72a8b28da5fe6d30fb8dc39b807f5fa96c8dffc17549f96e095"
     },
     {
       "id": "devpost:ajar",
@@ -424,7 +446,8 @@
         "consumer": 0.65
       },
       "rationale": "Generated brand experiences and attribution explicitly serve marketing businesses, while the promotional claims lack repository momentum evidence.",
-      "confidence": 0.87
+      "confidence": 0.87,
+      "input_hash": "4a7872af80588dba479b969514408e0749a582a26f6936a50b7207bb9ff3d9c4"
     },
     {
       "id": "devpost:hazarddetection",
@@ -440,7 +463,8 @@
         "consumer": 0.5
       },
       "rationale": "Collision-mesh simulations seek household injury hazards, but precision is acknowledged as limited and no repository is supplied.",
-      "confidence": 0.8
+      "confidence": 0.8,
+      "input_hash": "6d7fb620a083bf8ce8e3486c9a5e39610b22e3f7a7a1c5423e12b8b56ee08f69"
     },
     {
       "id": "devpost:360-world-model-clips-for-sports",
@@ -456,7 +480,8 @@
         "consumer": 0.9
       },
       "rationale": "Sports highlights use prompted H3 API calls for synthetic viewpoints, with only one repository star and no post-event commits.",
-      "confidence": 0.9
+      "confidence": 0.9,
+      "input_hash": "825a26f6806331b9db8368799ced33853c24a98d2f27912f85fda1530f8242af"
     },
     {
       "id": "devpost:fliq-5qfpcg",
@@ -472,7 +497,8 @@
         "consumer": 0.9
       },
       "rationale": "Forkable generated narratives are proposed, but implementation details are sparse and the repository has no measured momentum.",
-      "confidence": 0.68
+      "confidence": 0.68,
+      "input_hash": "f1a60ae7980d11eba1cc7817a8ce57bc5d62c0a167155b34085f0d9ab1182429"
     },
     {
       "id": "devpost:hercules12labours",
@@ -488,7 +514,8 @@
         "consumer": 1
       },
       "rationale": "A browser game teaches Hercules myths, though Reactor's precise role is unclear and no repository evidence is supplied.",
-      "confidence": 0.75
+      "confidence": 0.75,
+      "input_hash": "de4febfb7f762a9fd77f64edac9fce6dea292834c43457a7c124ea3831164086"
     },
     {
       "id": "devpost:reinforcement-learning-brain-surgical-simulation",
@@ -504,7 +531,8 @@
         "consumer": 0
       },
       "rationale": "A labeled voxel brain and reward-driven agent simulate DBS placement, but clinical validity and repository momentum are unverified.",
-      "confidence": 0.82
+      "confidence": 0.82,
+      "input_hash": "e4f4cacb4b1832a9b24a7cb43620089e62573d62b678588bad208f1ec9b0823c"
     },
     {
       "id": "devpost:dream-island-1to34n",
@@ -520,7 +548,8 @@
         "consumer": 1
       },
       "rationale": "A generated photo-safari game integrates Reactor and browser media tools, with no stars or post-event repository activity.",
-      "confidence": 0.92
+      "confidence": 0.92,
+      "input_hash": "2a3f6429c67ddc54c202309a81aeff7fd7df5b043cf95880374cf967d4b3d844"
     },
     {
       "id": "devpost:pact-tdywm9",
@@ -536,7 +565,8 @@
         "consumer": 1
       },
       "rationale": "Shared-flat document translation, bill splitting and chores are consumer utilities, with zero stars or continued commits despite the award.",
-      "confidence": 0.9
+      "confidence": 0.9,
+      "input_hash": "f3fd6d08de5436544af197f4986f544605bd9c4d79e089137b41f8297f085652"
     },
     {
       "id": "devpost:lazyq",
@@ -552,7 +582,8 @@
         "consumer": 0.8
       },
       "rationale": "QR-based virtual queues explicitly serve restaurant and store customers using conventional web technology, with no repository momentum.",
-      "confidence": 0.86
+      "confidence": 0.86,
+      "input_hash": "7816977132eec866b0dd32cb7a2a602140d6c2a0d088658730ea03bf1dbac29a"
     },
     {
       "id": "devpost:jabmap",
@@ -568,7 +599,8 @@
         "consumer": 1
       },
       "rationale": "Personalized travel-vaccine guidance and clinic discovery are health-focused, though AI details are limited and repository momentum is absent.",
-      "confidence": 0.84
+      "confidence": 0.84,
+      "input_hash": "1f1eaa74947c0a96d331a14c978ae4d06be61427527ab94d12b762b4b7c8c862"
     },
     {
       "id": "devpost:local-ish",
@@ -584,7 +616,8 @@
         "consumer": 1
       },
       "rationale": "AI local-price checks and shared travel spending support personal finance, but no public repository evidence is supplied.",
-      "confidence": 0.86
+      "confidence": 0.86,
+      "input_hash": "ac5adc60f0c436a5a17f98bbe5f20b3fcde720c2ca2e87b59a02f7f1f4bc3cdb"
     },
     {
       "id": "devpost:squidwardz",
@@ -600,7 +633,8 @@
         "consumer": 1
       },
       "rationale": "A crowdsourced campus occupancy map serves students; coding assistants do not establish product AI and the repository shows no momentum.",
-      "confidence": 0.91
+      "confidence": 0.91,
+      "input_hash": "ba129ef1f28eb1e54357a49763eab47b1231a3f91184e89d3d47186bf15df156"
     },
     {
       "id": "devpost:pythagoras",
@@ -616,7 +650,8 @@
         "consumer": 0.9
       },
       "rationale": "Indoor campus routing addresses accessibility and detours, but novel routing methods are unspecified and repository momentum is absent.",
-      "confidence": 0.83
+      "confidence": 0.83,
+      "input_hash": "1c1a27dbe52c2a2d1bed4807e637e7751161d05b4813f683c8e626bba66a06f3"
     },
     {
       "id": "devpost:sidequest-kg01jx",
@@ -632,7 +667,8 @@
         "consumer": 1
       },
       "rationale": "Student event discovery combines timetables, maps and AI services, with no stars or post-event commits and unclear business intent.",
-      "confidence": 0.83
+      "confidence": 0.83,
+      "input_hash": "398e5af40a7957d0cb7ec83b6fddf511fa123652085100ddd8cea9e84e1f8870"
     },
     {
       "id": "devpost:budgetbestie-tlybue",
@@ -648,7 +684,8 @@
         "consumer": 1
       },
       "rationale": "Personality-informed budget plans target student finances, though AI methods are unspecified and the repository has no momentum.",
-      "confidence": 0.84
+      "confidence": 0.84,
+      "input_hash": "844a1f292e95c8f0c0ec9218fd384c4ea7d478b0f500da8147c121c71ede70e1"
     },
     {
       "id": "devpost:docket-atd6pw",
@@ -664,7 +701,8 @@
         "consumer": 0.5
       },
       "rationale": "Provable housing-repair records support legal accountability, but blockchain tooling does not establish fintech and repository momentum is absent.",
-      "confidence": 0.77
+      "confidence": 0.77,
+      "input_hash": "fca0ab24256135c1c70dc68e27ba006ae55c52fd919f649151152c6495a56057"
     },
     {
       "id": "devpost:ami-k894h3",
@@ -680,7 +718,8 @@
         "consumer": 1
       },
       "rationale": "Safer walking routes and a callable AI companion target personal safety, with no explicit nonprofit status or repository momentum.",
-      "confidence": 0.87
+      "confidence": 0.87,
+      "input_hash": "0fdd8923beaf6317d2886a053217d30c0e1d9a28010f40ded9008118f709e298"
     },
     {
       "id": "devpost:flatmate-vo8ds0",
@@ -696,7 +735,8 @@
         "consumer": 1
       },
       "rationale": "An AI tenancy companion explains leases and tracks bills, while commercial intent is unstated and repository momentum is absent.",
-      "confidence": 0.87
+      "confidence": 0.87,
+      "input_hash": "f598f5bb5f4bdc17da3d2ff546931bb6efb1cde370202ee0617c3d9d35d28bc9"
     },
     {
       "id": "devpost:fairtime",
@@ -712,7 +752,8 @@
         "consumer": 0.35
       },
       "rationale": "Calendar overlays explicitly optimize team meeting workflows, but mathematical novelty is unestablished and the repository shows no momentum.",
-      "confidence": 0.79
+      "confidence": 0.79,
+      "input_hash": "57f4190f937fbd3f7c71533bc5944ed09baef1238e166c79dff1a1b13bafd8ee"
     },
     {
       "id": "devpost:phase-zero",
@@ -728,7 +769,8 @@
         "consumer": 0.8
       },
       "rationale": "Reusable patient profiles streamline clinical-trial applications and medication tracking, but AI functionality and repository activity metrics are not supplied.",
-      "confidence": 0.8
+      "confidence": 0.8,
+      "input_hash": "50beb42f9781f1de20908c46f4ddb46b769d6148aa4c99738191b1802d8a6da9"
     },
     {
       "id": "devpost:budget-group-trip-planner",
@@ -744,7 +786,8 @@
         "consumer": 1
       },
       "rationale": "Private group budgets and Wise cost splitting combine travel planning with payments, with no stars or post-event repository commits.",
-      "confidence": 0.88
+      "confidence": 0.88,
+      "input_hash": "e1abc18dd88653042340aa2335d1c583bdaa793361ea4eff084395bd1add87cc"
     },
     {
       "id": "devpost:navigable-j1qstk",
@@ -760,7 +803,8 @@
         "consumer": 1
       },
       "rationale": "Accessible campus routing uses a voice agent and existing services, with limited MVP coverage and no repository momentum.",
-      "confidence": 0.86
+      "confidence": 0.86,
+      "input_hash": "831a2c0dbe9e21c6dcacfca2c71f21b6119b6f50224b9a6397a4b1c6db19ee50"
     },
     {
       "id": "devpost:drug-me-up",
@@ -776,7 +820,8 @@
         "consumer": 1
       },
       "rationale": "Medication tracking combines openFDA information with a Gemini chatbot, but the alive repository still has no stars or post-event commits.",
-      "confidence": 0.92
+      "confidence": 0.92,
+      "input_hash": "2f0ff6cbd42af2c4249b8d643046e2668bc8121a6276268b9114892516ff4a67"
     },
     {
       "id": "devpost:skill-issue-ifhzsp",
@@ -792,7 +837,8 @@
         "consumer": 0.5
       },
       "rationale": "The stated social-impact mission matches students to charities needing skills, though product AI details and repository evidence are missing.",
-      "confidence": 0.87
+      "confidence": 0.87,
+      "input_hash": "7aac2b13bb2aaf4ae929a8d632ac10c001b95f50b5dfb218e63345f810fc9241"
     },
     {
       "id": "devpost:eyes-wise-open",
@@ -808,7 +854,8 @@
         "consumer": 1
       },
       "rationale": "Blink-rate tracking targets dry-eye prevention, but the sensing method is unspecified and repository momentum is absent.",
-      "confidence": 0.77
+      "confidence": 0.77,
+      "input_hash": "850ef50c23cbbd6d0e37ebf744f8ab2f726e746ba2e3a4ebca54dc4c78f0f5e6"
     },
     {
       "id": "devpost:savourit",
@@ -824,7 +871,8 @@
         "consumer": 1
       },
       "rationale": "Gemini grocery identification and expiry-aware recipes explicitly reduce food waste, with no hardware evidence or repository momentum.",
-      "confidence": 0.91
+      "confidence": 0.91,
+      "input_hash": "db966c0445b33bbd5f7b6de885115a338b356d38f004175c440a916e29d2e9fd"
     },
     {
       "id": "devpost:wise-lifeswitch",
@@ -840,7 +888,8 @@
         "consumer": 1
       },
       "rationale": "Cross-border student payment coordination is finance-focused, but implementation and AI details are limited and repository momentum is absent.",
-      "confidence": 0.76
+      "confidence": 0.76,
+      "input_hash": "73b17a75ff55ea0aaed8dff5093baf5c70c509b5ab350c509c2ec71bf4170680"
     },
     {
       "id": "devpost:organ-donor-s45c9r",
@@ -856,7 +905,8 @@
         "consumer": 0.7
       },
       "rationale": "An HTML organ-donation awareness platform has a public-benefit aim but no explicit nonprofit status and no repository momentum.",
-      "confidence": 0.84
+      "confidence": 0.84,
+      "input_hash": "bf794ea40ecb1a688b90915b347445f375e759e169f787a3185433cc9b7375ff"
     },
     {
       "id": "devpost:payprooof",
@@ -872,7 +922,8 @@
         "consumer": 0.9
       },
       "rationale": "Payment scam checks and exchange-rate comparisons target consumers, but AI implementation is unclear and the repository shows no momentum.",
-      "confidence": 0.83
+      "confidence": 0.83,
+      "input_hash": "9bdf10618b4e96fd9881543b95cf372d1dc17709c72007316de31f5e23832277"
     },
     {
       "id": "devpost:streetwise-lzbn04",
@@ -888,7 +939,8 @@
         "consumer": 1
       },
       "rationale": "Travel savings and photo-based affordability checks suggest consumer budgeting, with no repository momentum or clear AI implementation.",
-      "confidence": 0.8
+      "confidence": 0.8,
+      "input_hash": "b8c2216a8c1e5fc690ab69a639638a3ae640240b10e048ab718eab034c4337ea"
     },
     {
       "id": "devpost:where-s-everyone",
@@ -904,7 +956,8 @@
         "consumer": 1
       },
       "rationale": "Shared calendar availability supports social planning and lists Gemini integration, but its role is unspecified and repository momentum is absent.",
-      "confidence": 0.86
+      "confidence": 0.86,
+      "input_hash": "63b1aa54e6fbefc5ae6a482097ca4cfeaa292b9b63bfae164cde311e648be6a9"
     },
     {
       "id": "devpost:almanac-ytj9dg",
@@ -920,7 +973,8 @@
         "consumer": 1
       },
       "rationale": "Automatic task scheduling integrates calendars and lists Gemini, without demonstrated technical novelty or repository momentum.",
-      "confidence": 0.85
+      "confidence": 0.85,
+      "input_hash": "652dc0ec9968403e23316c64f7df51c7cd720dd29946cc07b5d032262eadbd2d"
     },
     {
       "id": "devpost:the-midnight-stacks",
@@ -936,7 +990,8 @@
         "consumer": 1
       },
       "rationale": "A standard WebGL virtual bookshelf emphasizes comfort, while one star and no post-event commits indicate minimal momentum.",
-      "confidence": 0.9
+      "confidence": 0.9,
+      "input_hash": "7465f265e567541c9b838083e871211dcd97e145e04eeff41315add5f560b590"
     },
     {
       "id": "devpost:areamdenvironmental-context-for-clinical-care",
@@ -952,7 +1007,8 @@
         "consumer": 0.1
       },
       "rationale": "Postcode-based environmental briefings support clinical care, but research novelty and public repository momentum are unverified.",
-      "confidence": 0.78
+      "confidence": 0.78,
+      "input_hash": "c67450e58d913c7b47e5fab42a0497da689f3a4e3252627d2caf58413ac1c095"
     },
     {
       "id": "devpost:cosmo-7s2p31",
@@ -968,7 +1024,8 @@
         "consumer": 1
       },
       "rationale": "Cultural food discovery and rankings are consumer features; Gemini is described as a coding aid and repository momentum is absent.",
-      "confidence": 0.91
+      "confidence": 0.91,
+      "input_hash": "41f5fa0115361faf4cfe3f83ad16eb48c433fc835c9ce933e86a9a8d614d9506"
     },
     {
       "id": "devpost:ding-5mn4wu",
@@ -984,7 +1041,8 @@
         "consumer": 1
       },
       "rationale": "Women's route safety uses mapping APIs, with no evidence of advanced engineering or post-event repository activity.",
-      "confidence": 0.9
+      "confidence": 0.9,
+      "input_hash": "651bc43bdbac6b61dd79f095728fbcf8f1b889747e182bd1a2a593b23bceac7a"
     },
     {
       "id": "devpost:cuore-the-student-health-app",
@@ -1000,7 +1058,8 @@
         "consumer": 1
       },
       "rationale": "AI health checklists, medication reminders and gamified habits target students, but the repository shows no momentum.",
-      "confidence": 0.92
+      "confidence": 0.92,
+      "input_hash": "90a3b6348d8993dc32abc4c0a6f6c838a253fcee44343e8e5ad9fd5a9fb60bf3"
     },
     {
       "id": "devpost:packr",
@@ -1016,7 +1075,8 @@
         "consumer": 1
       },
       "rationale": "Student relocation planning includes an AI item scanner, with no evidence of novel vision research or repository momentum.",
-      "confidence": 0.86
+      "confidence": 0.86,
+      "input_hash": "1ab31bb2e564f31c21fdf8c59741b1ca4b6041c8edad4a5037a6f9bc74cc6f4d"
     },
     {
       "id": "devpost:nod-and-hope",
@@ -1032,7 +1092,8 @@
         "consumer": 1
       },
       "rationale": "Multilingual visit preparation uses chat, voice and document input, but its dormant repository provides no momentum evidence.",
-      "confidence": 0.86
+      "confidence": 0.86,
+      "input_hash": "3a00ff8d9749b983ef0660c82183f3f3e045eca602e4f7c52a42a8b6de53e801"
     },
     {
       "id": "devpost:tripezium",
@@ -1048,7 +1109,8 @@
         "consumer": 1
       },
       "rationale": "Chat-driven itineraries combine travel discovery with currency budgeting, but no public repository evidence is supplied.",
-      "confidence": 0.85
+      "confidence": 0.85,
+      "input_hash": "17dbf3466f4520b65c9aefb02c1d8f41fe05c8a1d6362d0c3891e79620e5c3d8"
     },
     {
       "id": "devpost:flow-path",
@@ -1064,7 +1126,8 @@
         "consumer": 0.9
       },
       "rationale": "Reproductive-health education and care navigation list Gemini integration, but neither nonprofit intent nor repository momentum is established.",
-      "confidence": 0.86
+      "confidence": 0.86,
+      "input_hash": "7e54c86757701bcff921dd252e559416b069d42b486151d92ddc77d0e6772052"
     },
     {
       "id": "devpost:pennywise-or7bmp",
@@ -1080,7 +1143,8 @@
         "consumer": 1
       },
       "rationale": "Budgeting and shared-expense management are explicit, whereas listed AI coding tools do not establish AI functionality or traction.",
-      "confidence": 0.88
+      "confidence": 0.88,
+      "input_hash": "20b1c1bc6b91c16025967d68e4e16556009e598ddbfab5dde9dce62802b3e4de"
     },
     {
       "id": "devpost:her-voice-rjbu9e",
@@ -1096,7 +1160,8 @@
         "consumer": 0.95
       },
       "rationale": "A supportive symptom chatbot produces summaries for women, with no clinical research novelty or repository momentum demonstrated.",
-      "confidence": 0.91
+      "confidence": 0.91,
+      "input_hash": "62b97cca462da469a6a68d9f445c7b8e7c74400761b2f2beb382b2177f8cb098"
     },
     {
       "id": "devpost:iku-hackathon-project",
@@ -1112,7 +1177,8 @@
         "consumer": 0.85
       },
       "rationale": "Student timetable organization is described broadly, without clear AI functionality or supplied repository evidence.",
-      "confidence": 0.65
+      "confidence": 0.65,
+      "input_hash": "bf02f81629136ac6d18fe1ba0efaa0dcc30efcbb18435abfead3da4c4692813a"
     },
     {
       "id": "devpost:beantogether",
@@ -1128,7 +1194,8 @@
         "consumer": 1
       },
       "rationale": "Cafe discovery combines mapping APIs and Gemini-generated tags, but no repository evidence establishes public momentum.",
-      "confidence": 0.9
+      "confidence": 0.9,
+      "input_hash": "0d6460f2ed84df484e8973f221d6037b84213518411ce28cd8470210027fdfaa"
     },
     {
       "id": "devpost:the-hub-i2p4aj",
@@ -1144,7 +1211,8 @@
         "consumer": 1
       },
       "rationale": "Aggregating student coursework and society information is ordinary application functionality, with no repository momentum shown.",
-      "confidence": 0.91
+      "confidence": 0.91,
+      "input_hash": "630cd36225470650ba080bfbd267a100e67fd9c64e00d608bc2787403992b882"
     },
     {
       "id": "devpost:tempo-gquotz",
@@ -1160,7 +1228,8 @@
         "consumer": 1
       },
       "rationale": "A reading-accessibility extension supports dyslexia and ADHD, but its award does not substitute for missing repository momentum evidence.",
-      "confidence": 0.92
+      "confidence": 0.92,
+      "input_hash": "d7d9ce0eb98cdfa3c773c4b35ea57227f8f2d0274a382b98486205482194f4a9"
     },
     {
       "id": "devpost:prisma_leafhacks",
@@ -1176,7 +1245,8 @@
         "consumer": 0.5
       },
       "rationale": "A sparse Swift productivity concept has one post-event commit, leaving functionality and domain scope uncertain.",
-      "confidence": 0.4
+      "confidence": 0.4,
+      "input_hash": "0de620e19bfe3e7026aeff5dd2160ffb596ed780a13e56942da1d3bb90c4361b"
     },
     {
       "id": "devpost:unravel-ksuajt",
@@ -1192,7 +1262,8 @@
         "consumer": 1
       },
       "rationale": "Gemini-backed progressive concept maps support accessible reading, but the repository has no stars or post-event commits.",
-      "confidence": 0.89
+      "confidence": 0.89,
+      "input_hash": "a48a6041ddb999d209f0b4d627a1fc8718cdbb9e39a25ddd20076302d189e259"
     },
     {
       "id": "devpost:hacka-vymnld",
@@ -1208,7 +1279,8 @@
         "consumer": 0.3
       },
       "rationale": "Only helping students is stated, and an inactive repository provides no evidence of functionality or momentum.",
-      "confidence": 0.25
+      "confidence": 0.25,
+      "input_hash": "b90795679034ac191401a0100843f9129efb71450d96711cb42854503ed28dd3"
     },
     {
       "id": "devpost:study-flow-y2okcp",
@@ -1224,7 +1296,8 @@
         "consumer": 1
       },
       "rationale": "Gemini generates personalized study packs and social challenges, but no repository evidence supports public momentum.",
-      "confidence": 0.91
+      "confidence": 0.91,
+      "input_hash": "567948e6ee1178859638be12f0790c2948cd94e3703bab508e9607f7c859b96d"
     },
     {
       "id": "devpost:focusd",
@@ -1240,7 +1313,8 @@
         "consumer": 1
       },
       "rationale": "Accessible UCAT preparation includes a computer tutor and calming exercises, but implementation details and repository momentum are limited.",
-      "confidence": 0.8
+      "confidence": 0.8,
+      "input_hash": "1234532918db215430d9a21f64d6d533528924287096ef21460124cac7dc18eb"
     },
     {
       "id": "devpost:clarity-s0w4fk",
@@ -1256,7 +1330,8 @@
         "consumer": 1
       },
       "rationale": "Gemini rewriting and accessible document conversion are concrete features, while six post-event commits show modest continuation rather than broad adoption.",
-      "confidence": 0.95
+      "confidence": 0.95,
+      "input_hash": "73e17895ee2c731cb649a619abb91a04ee55c1b7cd2f347eaf5b4d0c1a358dc2"
     },
     {
       "id": "devpost:learndifferent",
@@ -1272,7 +1347,8 @@
         "consumer": 1
       },
       "rationale": "Accessible reading features accompany Gemini-generated learning tools, but no public repository momentum is supplied.",
-      "confidence": 0.87
+      "confidence": 0.87,
+      "input_hash": "967b9a5a7e21683d7acc6f1626aea4ef3227a2d08f36dde8b7c85a01319769f9"
     },
     {
       "id": "devpost:neurolearn-08wxed",
@@ -1288,7 +1364,8 @@
         "consumer": 1
       },
       "rationale": "AI adaptation to sensory preferences is claimed, and six post-event commits show modest development despite limited implementation detail.",
-      "confidence": 0.79
+      "confidence": 0.79,
+      "input_hash": "ff39daeedc2ac017e414e698a77d1f1a6247a82e1d9dc537d9a6994fa05be255"
     },
     {
       "id": "devpost:ucep",
@@ -1304,7 +1381,8 @@
         "consumer": 0.5
       },
       "rationale": "Active-recall education is suggested, but listed AI tools do not clarify functionality and the repository shows no momentum.",
-      "confidence": 0.4
+      "confidence": 0.4,
+      "input_hash": "07ec4a1317c74e5abcb2dc90266414dc349e88d01ffb3f508b815d7a97532d74"
     },
     {
       "id": "devpost:de-clutter",
@@ -1320,7 +1398,8 @@
         "consumer": 0.45
       },
       "rationale": "A learning tagline and Gemini stack offer little functional evidence, with a dead repository and missing momentum counts.",
-      "confidence": 0.3
+      "confidence": 0.3,
+      "input_hash": "714efa47581acb32ae4f64c88633fc806055aba3497f10ee924f49358290c670"
     },
     {
       "id": "devpost:quizzverse-f7bktx",
@@ -1336,7 +1415,8 @@
         "consumer": 1
       },
       "rationale": "AI quizzes and flashcards combine with multiplayer study rooms, but the repository has no demonstrated post-event momentum.",
-      "confidence": 0.92
+      "confidence": 0.92,
+      "input_hash": "1f0b41877ac332903fb27e06d1a7bb5ac2126086690f9478722426c78ba588df"
     },
     {
       "id": "devpost:edutech-learning-style-quiz",
@@ -1352,7 +1432,8 @@
         "consumer": 0.9
       },
       "rationale": "A learning-preference quiz was built using AI tools, but runtime AI and repository momentum are not evidenced.",
-      "confidence": 0.85
+      "confidence": 0.85,
+      "input_hash": "6556b2f8dd879fcd8738cd2ccd736fbb0e099489ec01d4fd7b33e584e34b2a91"
     },
     {
       "id": "devpost:paramark",
@@ -1368,7 +1449,8 @@
         "consumer": 1
       },
       "rationale": "Gemini paper marking has explicit funding and marketing ambitions, while two post-event commits provide only slight public momentum.",
-      "confidence": 0.9
+      "confidence": 0.9,
+      "input_hash": "8af3849647123e33be671d85c7b8870f7e6a393d0fcac65994c79866671aca1d"
     },
     {
       "id": "devpost:social-learning",
@@ -1384,7 +1466,8 @@
         "consumer": 1
       },
       "rationale": "Study support for ADHD and social anxiety uses voiced sprites, but research novelty and repository momentum are not established.",
-      "confidence": 0.81
+      "confidence": 0.81,
+      "input_hash": "414dfabe90178c324c0e0cd7355c1cd80db22d794e62419cddd89486f4c6f49f"
     },
     {
       "id": "devpost:doom-study",
@@ -1400,7 +1483,8 @@
         "consumer": 1
       },
       "rationale": "Gemini chunks and rewrites lessons into gamified microlearning, but the concept lacks supplied repository evidence.",
-      "confidence": 0.84
+      "confidence": 0.84,
+      "input_hash": "9bffab4537983086508af06253e5f05738fb9cfedae54170ef3d2223f82a4fbb"
     },
     {
       "id": "devpost:adapt-6jzwg9",
@@ -1416,7 +1500,8 @@
         "consumer": 1
       },
       "rationale": "A Gemini study companion targets dyslexia and ADHD, but cited learning research does not establish technical novelty or repository momentum.",
-      "confidence": 0.85
+      "confidence": 0.85,
+      "input_hash": "08473aff5bf4b62f1cbf49ec9b2309b88ccc0e0aa1fa4cb28c8ebe9b6577e4e5"
     },
     {
       "id": "devpost:adapthub",
@@ -1432,7 +1517,8 @@
         "consumer": 0.9
       },
       "rationale": "Multiple revision techniques are described, with Claude used for development and no supplied repository momentum evidence.",
-      "confidence": 0.75
+      "confidence": 0.75,
+      "input_hash": "29214af1fa752fb70e426fafffced277f3297fdb4e5e09c1eb81003f7cd1da2c"
     },
     {
       "id": "devpost:study-thing",
@@ -1448,7 +1534,8 @@
         "consumer": 1
       },
       "rationale": "GCSE STEM flashcards and revision tools target students, while code-generation tools alone establish neither AI functionality nor traction.",
-      "confidence": 0.86
+      "confidence": 0.86,
+      "input_hash": "d2c64ef79b6872891779fc958769ad2757c8f4fc7999db12a995003153b756fc"
     },
     {
       "id": "devpost:discerre",
@@ -1464,7 +1551,8 @@
         "consumer": 1
       },
       "rationale": "Gemini selects and generates accessible revision resources, but the repository shows no post-event momentum.",
-      "confidence": 0.91
+      "confidence": 0.91,
+      "input_hash": "ea30952906bc84d1890c6b70e7aebd3e7522d0b400451f731ea628c2c306c194"
     },
     {
       "id": "devpost:leafhack-86jhdr",
@@ -1480,7 +1568,8 @@
         "consumer": 0.9
       },
       "rationale": "Anki and Gemini integration aim at interactive revision, but feature detail and repository momentum evidence are sparse.",
-      "confidence": 0.66
+      "confidence": 0.66,
+      "input_hash": "a3a204aafc9bbeb0536d15a3db5e8f9e949101a0eecb7264ccbc007291504d3b"
     },
     {
       "id": "devpost:redpen-ai-maths-marking",
@@ -1496,7 +1585,8 @@
         "consumer": 1
       },
       "rationale": "AI annotates handwritten mathematical errors, but supplied details do not demonstrate novel models or repository momentum.",
-      "confidence": 0.88
+      "confidence": 0.88,
+      "input_hash": "36297081e17a49107731661914b672e232101a2cbf782b07ed7dac561c78728e"
     },
     {
       "id": "devpost:study-net-yaphkr",
@@ -1512,7 +1602,8 @@
         "consumer": 1
       },
       "rationale": "Personalized study communities target neurodivergent students, but AI implementation and public repository momentum are unspecified.",
-      "confidence": 0.76
+      "confidence": 0.76,
+      "input_hash": "41aadb049328c9c1481b3e95da700738baaf58419e6a4d4cb6154f7d155c7855"
     },
     {
       "id": "devpost:peckish-s2uqwd",
@@ -1528,7 +1619,8 @@
         "consumer": 1
       },
       "rationale": "Gemini generates resources and evaluates teach-back explanations, with one post-event commit indicating only slight continuation.",
-      "confidence": 0.94
+      "confidence": 0.94,
+      "input_hash": "df1b27846fbc066adc4070365966826cb7fa418d5ffad97b0b4c5231421365c1"
     },
     {
       "id": "devpost:shape-shooter-study",
@@ -1544,7 +1636,8 @@
         "consumer": 1
       },
       "rationale": "Arcade gameplay alternates with revision questions, with no explicit AI feature or repository momentum.",
-      "confidence": 0.87
+      "confidence": 0.87,
+      "input_hash": "31c46dbb72a9bcceaf797a39ee32a439a63cf85479424fbbb8ae2c189299c0ce"
     },
     {
       "id": "devpost:kyneta",
@@ -1560,7 +1653,8 @@
         "consumer": 1
       },
       "rationale": "Generated logic puzzles gamify GCSE revision using Gemini, but no public repository evidence is supplied.",
-      "confidence": 0.83
+      "confidence": 0.83,
+      "input_hash": "911e434ca2f610d23fc92a93aa040431e321d510fac0cdfe16b10e318f3072bc"
     },
     {
       "id": "devpost:prism-2vtn4k",
@@ -1576,7 +1670,8 @@
         "consumer": 0.9
       },
       "rationale": "A research-informed adaptive learning proof of concept is described, but algorithmic novelty and repository momentum remain unproven.",
-      "confidence": 0.72
+      "confidence": 0.72,
+      "input_hash": "cc40f825e88fee8a60b560301c12bea8197d6a159636d4e448754634872649a5"
     },
     {
       "id": "devpost:dyslexiease",
@@ -1592,7 +1687,8 @@
         "consumer": 0.85
       },
       "rationale": "Dyslexia assistance is explicit, but sparse feature details and an inactive repository limit confidence in implementation.",
-      "confidence": 0.56
+      "confidence": 0.56,
+      "input_hash": "bb55576ea80b6c4c5444f4ddae9a599ad82e4889b40a34c8ae617f276cc41482"
     },
     {
       "id": "devpost:fire-shield-vcwy04",
@@ -1608,7 +1704,8 @@
         "consumer": 0
       },
       "rationale": "Geospatial exposure tracking supports firefighter safety using simulated data, with one star but no post-event commits or explicit business model.",
-      "confidence": 0.81
+      "confidence": 0.81,
+      "input_hash": "c4e879d79de8fb9b95d38269ba2f3ca2497724ecfaee3fc50ad194eb2b900c5b"
     },
     {
       "id": "devpost:pharos-vu4epb",
@@ -1624,7 +1721,8 @@
         "consumer": 0
       },
       "rationale": "Weather-triggered medication review combines health alerts and prescribing data, but validation and repository momentum counts are missing.",
-      "confidence": 0.8
+      "confidence": 0.8,
+      "input_hash": "e2fe40c927e99328c762b6336d8e3eda2591b6ad1b82d4cbaae7e1064831e416"
     },
     {
       "id": "devpost:heatguard-piw9ab",
@@ -1640,7 +1738,8 @@
         "consumer": 0
       },
       "rationale": "Heat-safety decisions and contractor compliance evidence have explicit business use, with 100 post-event commits but only one star.",
-      "confidence": 0.92
+      "confidence": 0.92,
+      "input_hash": "18550ea6255b1e43b45bee36aa9ef195b5264b55f96fe3060d30aefc30fd77f4"
     },
     {
       "id": "devpost:prisma-jqt53a",
@@ -1656,7 +1755,8 @@
         "consumer": 1
       },
       "rationale": "AI climate-health questionnaires target women's personalized risk awareness, with four post-event commits but no demonstrated clinical validation.",
-      "confidence": 0.86
+      "confidence": 0.86,
+      "input_hash": "1d1bf1e5a72383a1a462c5bf9a4091701903b08ea2ead0ec7e4fa935417268a4"
     },
     {
       "id": "devpost:climatecare-sentinel",
@@ -1672,7 +1772,8 @@
         "consumer": 0.1
       },
       "rationale": "Climate-health forecasting is described without model details, and the repository has zero stars and one post-event commit.",
-      "confidence": 0.82
+      "confidence": 0.82,
+      "input_hash": "f7e95b93b840ec4fa8d7120728ff5dfd71500fd06ae5c20b12fbb53b0eef9044"
     },
     {
       "id": "devpost:breathewise-respicast",
@@ -1688,7 +1789,8 @@
         "consumer": 0.1
       },
       "rationale": "Cold-weather and mould-risk prevention targets NHS planning, but technical detail is limited and repository momentum is absent.",
-      "confidence": 0.78
+      "confidence": 0.78,
+      "input_hash": "11d194bd1586a4f27f920fb17eb6e6bca4593a542e1687018970445411cc97a1"
     },
     {
       "id": "devpost:halo-d3zlkb",
@@ -1704,7 +1806,8 @@
         "consumer": 0.8
       },
       "rationale": "An AI-assisted disaster resource map supports community relief, with no repository evidence or explicit nonprofit status supplied.",
-      "confidence": 0.85
+      "confidence": 0.85,
+      "input_hash": "e5e915c0f6b5beb5892d5ad60c375e0ca781229ff3d8bd18bbf6a7a52193d00b"
     },
     {
       "id": "devpost:barb",
@@ -1720,7 +1823,8 @@
         "consumer": 0
       },
       "rationale": "Flood-related NHS supply shortages define the use case, while implementation details and repository momentum are limited.",
-      "confidence": 0.79
+      "confidence": 0.79,
+      "input_hash": "abf557c6faa59a2c8a55f0f797ce345639d239cf5705232d685a290a945fedc7"
     },
     {
       "id": "devpost:oya",
@@ -1736,7 +1840,8 @@
         "consumer": 0.65
       },
       "rationale": "Claude agents combine established heat thresholds, weather APIs and symptom messaging, with no post-event repository activity.",
-      "confidence": 0.94
+      "confidence": 0.94,
+      "input_hash": "71f8d090e5e54eeaa1337411118d4aaa442c9352a1c08a62f13dcbafb381c7c1"
     },
     {
       "id": "devpost:cross-sight",
@@ -1752,7 +1857,8 @@
         "consumer": 0.1
       },
       "rationale": "Hospital respiratory alerts use deterministic scoring and Claude integrations rather than demonstrated research novelty, with no repository momentum.",
-      "confidence": 0.94
+      "confidence": 0.94,
+      "input_hash": "1b5e99134b444584746ba22080841769e0b413bf34db6b0e97278b2493e5334f"
     },
     {
       "id": "devpost:friendsheep",
@@ -1768,7 +1874,8 @@
         "consumer": 1
       },
       "rationale": "The multiplayer sheep game used AI for visual production, while two stars and no later commits indicate minimal public momentum.",
-      "confidence": 0.91
+      "confidence": 0.91,
+      "input_hash": "495e15cd786bbe810d656a20064c685175dded52f74ca26c752126a17a6df543"
     },
     {
       "id": "devpost:catch-before-they-snatch",
@@ -1784,7 +1891,8 @@
         "consumer": 1
       },
       "rationale": "A browser multiplayer pursuit game uses React, Three.js and Socket.io, with no public repository evidence supplied.",
-      "confidence": 0.94
+      "confidence": 0.94,
+      "input_hash": "f3c1fe75fe89e74d13becd37686960d9dd8520ae9ce325be81cc5aa269150dec"
     },
     {
       "id": "devpost:beatfall",
@@ -1800,7 +1908,8 @@
         "consumer": 1
       },
       "rationale": "Audio instrument separation supports a rhythm game, but methods and repository evidence are missing.",
-      "confidence": 0.58
+      "confidence": 0.58,
+      "input_hash": "d3ea8207d9a44e6ec5a70d1c725bdc18d32dc3973d058436a1104ecbeaf61c57"
     },
     {
       "id": "devpost:last-stand-pv1qy6",
@@ -1816,7 +1925,8 @@
         "consumer": 1
       },
       "rationale": "ESP32/IMU hardware and computer vision drive physical combat controls, though the dead repository lacks detailed momentum metrics.",
-      "confidence": 0.9
+      "confidence": 0.9,
+      "input_hash": "e381adf17c549bcb6cfb87ea5ee899ab669897079b33e17c15a089dc76ca85ca"
     },
     {
       "id": "devpost:linkedin-fighters",
@@ -1832,7 +1942,8 @@
         "consumer": 1
       },
       "rationale": "LinkedIn attributes become fighting-game statistics in a Rork-built app, with no runtime AI or repository momentum established.",
-      "confidence": 0.91
+      "confidence": 0.91,
+      "input_hash": "2c7896b93ab6a2481f9c36fd7a40975f82182c3f17e389c08654c0d37813133b"
     },
     {
       "id": "devpost:deadly-arcane",
@@ -1848,7 +1959,8 @@
         "consumer": 1
       },
       "rationale": "Camera-based hand gestures cast game spells, but the tracking method and public repository evidence are unspecified.",
-      "confidence": 0.69
+      "confidence": 0.69,
+      "input_hash": "d8d3613fe6349cef733251ccd0c98ab604e913a44793858ca5229701253a986a"
     },
     {
       "id": "devpost:cakecanvas",
@@ -1864,7 +1976,8 @@
         "consumer": 1
       },
       "rationale": "Personalized cake postcards and competitive minigames are described, but runtime generation methods and repository momentum are unclear.",
-      "confidence": 0.72
+      "confidence": 0.72,
+      "input_hash": "6f4118f74d110358d60e16ac907f62d7f40664668f25d8524fb9410cb4a2b545"
     },
     {
       "id": "devpost:save-dora",
@@ -1880,7 +1993,8 @@
         "consumer": 0.2
       },
       "rationale": "Only a title and Rork tag are supplied, leaving functionality and public momentum unknown.",
-      "confidence": 0.15
+      "confidence": 0.15,
+      "input_hash": "c28df632de711dcee0c7a9bbbb943a456fffb442bd63f5d997d36041b35ad6b3"
     },
     {
       "id": "devpost:food-cup",
@@ -1896,7 +2010,8 @@
         "consumer": 1
       },
       "rationale": "A food-themed multiplayer football party game is described, but AI tooling does not establish runtime AI and no repository is supplied.",
-      "confidence": 0.86
+      "confidence": 0.86,
+      "input_hash": "9242034778856dd2d5889aae9238a28685c364b1551861bdc6c6a0e5da363caf"
     },
     {
       "id": "devpost:last-card",
@@ -1912,7 +2027,8 @@
         "consumer": 1
       },
       "rationale": "Shape-and-pattern matching powers a mobile multiplayer card game; AI is only identified as build tooling and repository evidence is absent.",
-      "confidence": 0.94
+      "confidence": 0.94,
+      "input_hash": "3958151cb90884e6ad1cde56b622f84c863ca4b4d2a4dbf3ec5825a1002bf773"
     },
     {
       "id": "devpost:trial-by-vibe",
@@ -1928,7 +2044,8 @@
         "consumer": 1
       },
       "rationale": "A courtroom game uses OpenRouter for its judge, with no public repository evidence supplied.",
-      "confidence": 0.86
+      "confidence": 0.86,
+      "input_hash": "ef0355dbaf6ca1099fe35a8d412763b655d7ab2ec5c9fcb68d8b1548d07140c4"
     },
     {
       "id": "devpost:mafia-ai",
@@ -1944,7 +2061,8 @@
         "consumer": 1
       },
       "rationale": "Players identify an AI opponent through social minigames, but claimed playability is unsupported by repository momentum data.",
-      "confidence": 0.9
+      "confidence": 0.9,
+      "input_hash": "6191bccc399d3d6d74aaee2f3fde3053f7e4a88c7316413f6b495a807e1a5d23"
     },
     {
       "id": "devpost:shadequest",
@@ -1960,7 +2078,8 @@
         "consumer": 1
       },
       "rationale": "Timed shading exercises and rankings define an art-practice game, with scoring methods and repository evidence unspecified.",
-      "confidence": 0.85
+      "confidence": 0.85,
+      "input_hash": "bd1d998836acf0a019836ed314672ee2b731d137d71e04134187b147d12b6e6d"
     },
     {
       "id": "devpost:4d-arena-shooter",
@@ -1976,7 +2095,8 @@
         "consumer": 1
       },
       "rationale": "An extra distance dimension modifies shooter damage mechanics without establishing research novelty or public repository momentum.",
-      "confidence": 0.89
+      "confidence": 0.89,
+      "input_hash": "f6cd2be7d135da055514d94880c0f7d1eb825b677e9b162cf06ced4227cb3884"
     },
     {
       "id": "devpost:mini-game-project",
@@ -1992,7 +2112,8 @@
         "consumer": 0.9
       },
       "rationale": "Desk-exercise minigames cite TensorFlow and AI-driven motion, but implementation detail and repository evidence are limited.",
-      "confidence": 0.73
+      "confidence": 0.73,
+      "input_hash": "b975bb866045eec31b50be3630694805b06dd77197a85e31ff8e216897bdce0b"
     },
     {
       "id": "devpost:where-to-xr9geh",
@@ -2008,7 +2129,8 @@
         "consumer": 1
       },
       "rationale": "AI-generated questions turn group planning into a multiplayer party game, with no repository evidence supplied.",
-      "confidence": 0.92
+      "confidence": 0.92,
+      "input_hash": "8134f3604f81cf1d400d702b3acffef82ee9238953f168f5e9360d83b750d523"
     },
     {
       "id": "devpost:bucketlist-90ovyz",
@@ -2024,7 +2146,8 @@
         "consumer": 1
       },
       "rationale": "AI agents coordinate saved activities and friend preferences, while the repository is marked dead with no detailed momentum metrics.",
-      "confidence": 0.85
+      "confidence": 0.85,
+      "input_hash": "9b50ecd8d1ff96cb741cfefddf9bb8eea1a7cbd78e89c98e491316d04b18578d"
     },
     {
       "id": "devpost:mythic",
@@ -2040,7 +2163,8 @@
         "consumer": 0.05
       },
       "rationale": "APK reverse engineering produces an unofficial SDK covering payments and mini apps, but public repository momentum is unavailable.",
-      "confidence": 0.88
+      "confidence": 0.88,
+      "input_hash": "e4ec99f1ca57ca9c44827a102f554d64b5989b462867969a851892f0d2a99832"
     },
     {
       "id": "devpost:papapath",
@@ -2056,7 +2180,8 @@
         "consumer": 1
       },
       "rationale": "An AI pregnancy companion gives expectant fathers guidance and support, with no public repository evidence supplied.",
-      "confidence": 0.9
+      "confidence": 0.9,
+      "input_hash": "bb73fc17d723ce987fe6f88e9d9cafbf8b96c4363869c8df02c9b3c6077d1025"
     },
     {
       "id": "devpost:perinatal-companion",
@@ -2072,7 +2197,8 @@
         "consumer": 0.95
       },
       "rationale": "Multilingual AI supports pregnancy check-ins and appointment summaries, but underserved targeting does not establish nonprofit intent or repository momentum.",
-      "confidence": 0.92
+      "confidence": 0.92,
+      "input_hash": "3dcb583f53a809a1bbeefe334813779369300695d87cf765007d959d76c38c70"
     },
     {
       "id": "devpost:preventpath",
@@ -2088,7 +2214,8 @@
         "consumer": 0.9
       },
       "rationale": "NICE-grounded rules guide preventive care while an LLM explains results, with four stars but no post-event commits.",
-      "confidence": 0.96
+      "confidence": 0.96,
+      "input_hash": "8d806e5cee28ddb8b391bcc88ff7a90c1203573bef5bbf904dc2ecbc5629e87e"
     },
     {
       "id": "devpost:questmix",
@@ -2104,7 +2231,8 @@
         "consumer": 1
       },
       "rationale": "API-based AI generates social quests and verifies completion, with zero stars and no post-event commits.",
-      "confidence": 0.95
+      "confidence": 0.95,
+      "input_hash": "317f82029ec27ff86870aac533c49c72dda2180d21b5c60fbfce099bcfd17019"
     },
     {
       "id": "devpost:healthlongi",
@@ -2120,7 +2248,8 @@
         "consumer": 1
       },
       "rationale": "Apple Health, validated questionnaires and AI summaries support prevention, while an alive repository has only one later commit and zero stars.",
-      "confidence": 0.92
+      "confidence": 0.92,
+      "input_hash": "a2ce472edb5c5acb3ff1384c38cd80e43c53dd25b998c2af3cf3349e6b1c61a8"
     },
     {
       "id": "devpost:roll-call-fvq7oy",
@@ -2136,7 +2265,8 @@
         "consumer": 1
       },
       "rationale": "AI-generated roleplay revives inactive group chats, with zero repository stars and no post-event commits.",
-      "confidence": 0.94
+      "confidence": 0.94,
+      "input_hash": "5aa80afa89428cb14f471434d64ac9e0808f392b74c3d542211fce4d3a0565c8"
     },
     {
       "id": "devpost:rally-xmeygo",
@@ -2152,7 +2282,8 @@
         "consumer": 1
       },
       "rationale": "AI interprets group-chat constraints to coordinate plans, but no public repository evidence is supplied.",
-      "confidence": 0.87
+      "confidence": 0.87,
+      "input_hash": "06f0ca6e67a44601526246464d6d7fab895db65796c2cbcae22ca8b37aafcebc"
     },
     {
       "id": "devpost:impryntd-agentic-business",
@@ -2168,7 +2299,8 @@
         "consumer": 1
       },
       "rationale": "Theatre journaling explicitly pairs with agents running a business, while the repository is dead and detailed momentum metrics are missing.",
-      "confidence": 0.93
+      "confidence": 0.93,
+      "input_hash": "d22abad939785ffedf5bdf5ff450efbe3055a5118614312312e01e5962a93939"
     },
     {
       "id": "devpost:night-diver",
@@ -2184,7 +2316,8 @@
         "consumer": 1
       },
       "rationale": "AI alter egos generate imaginary travel logs and images, with no repository evidence or clinical focus established.",
-      "confidence": 0.9
+      "confidence": 0.9,
+      "input_hash": "5a446db4258c7a3117daa3970d36e2968b019a8749ede61e5d778a808a55d53d"
     },
     {
       "id": "devpost:artemis-4ig3c9",
@@ -2200,7 +2333,8 @@
         "consumer": 0.95
       },
       "rationale": "Voice-first maternity triage targets underserved patients, but nonprofit status is unstated and the repository is marked dead without metrics.",
-      "confidence": 0.85
+      "confidence": 0.85,
+      "input_hash": "56630c1ecb8a4062ab9fd79abeb1b39b782183439abc59bd5341b9f8e07e371c"
     },
     {
       "id": "devpost:pixie-api",
@@ -2216,7 +2350,8 @@
         "consumer": 0.8
       },
       "rationale": "A REST API exposes AI emotion analysis and reply coaching, with no explicit business model or repository momentum supplied.",
-      "confidence": 0.93
+      "confidence": 0.93,
+      "input_hash": "fe9fa4a48b2790c87d80cc153effdd83e887615780c4e32d5455120a96ae8ce5"
     },
     {
       "id": "devpost:a-fully-ai-enhanced-social-app",
@@ -2232,7 +2367,8 @@
         "consumer": 1
       },
       "rationale": "AI turns chats and photos into mood-aware personal diaries, but implementation and repository evidence remain limited.",
-      "confidence": 0.82
+      "confidence": 0.82,
+      "input_hash": "262b9e90ec27c5c56888878121abd928990e8412fd4a6d7c58058ea1e22b4f16"
     },
     {
       "id": "devpost:popiq",
@@ -2248,7 +2384,8 @@
         "consumer": 1
       },
       "rationale": "A curated daily-fact widget targets casual learning, while the AI tag lacks functional detail and no repository is supplied.",
-      "confidence": 0.8
+      "confidence": 0.8,
+      "input_hash": "6be7323dde69297b76150ed78af7946d01c33f9b69d12feb36379d0fb94604bc"
     },
     {
       "id": "devpost:traitor",
@@ -2264,7 +2401,8 @@
         "consumer": 1
       },
       "rationale": "An AI ringleader runs personalized social dares and betrayal reveals, with no public repository evidence supplied.",
-      "confidence": 0.88
+      "confidence": 0.88,
+      "input_hash": "281329b47fff0c761cd913576529a687bc293577247c4933d84488d1b27196c8"
     },
     {
       "id": "devpost:final-ui-design-for-app",
@@ -2280,7 +2418,8 @@
         "consumer": 1
       },
       "rationale": "The social-matching interface proposes Pixie-powered AI coaching but explicitly leaves functionality unimplemented and supplies no repository.",
-      "confidence": 0.92
+      "confidence": 0.92,
+      "input_hash": "fd3d89618a221bb9c0e312f86407d99f2fdfe313758e657c7088d658b6f3a1da"
     },
     {
       "id": "devpost:project-mira",
@@ -2296,7 +2435,8 @@
         "consumer": 0.95
       },
       "rationale": "Maternity symptom guidance routes users toward NHS care, with three later commits but zero stars and dormant status.",
-      "confidence": 0.88
+      "confidence": 0.88,
+      "input_hash": "060c34eb54b96d8f4efbae5da38a4206a140d127eeaa7d71d8efcafdbdcf0c6d"
     },
     {
       "id": "devpost:throughline-btap3e",
@@ -2312,7 +2452,8 @@
         "consumer": 0.9
       },
       "rationale": "Mental-health journaling becomes GP briefs, but AI implementation is unspecified and the repository has no stars or later commits.",
-      "confidence": 0.81
+      "confidence": 0.81,
+      "input_hash": "bd7ae3c5d6befda9365a1d42dc8a628c59c00090341122dbe616621b0384ae9e"
     },
     {
       "id": "devpost:vibechat-planning-agent",
@@ -2328,7 +2469,8 @@
         "consumer": 1
       },
       "rationale": "A Python LangChain agent leads group planning through API integrations, with no supplied repository evidence.",
-      "confidence": 0.94
+      "confidence": 0.94,
+      "input_hash": "942f11232193e69457d28a6bbd2f7d13320c6e5752b7967b01f3897a6ff749d3"
     },
     {
       "id": "devpost:build-with-zymix-team-51-ejaz-ahmed",
@@ -2344,7 +2486,8 @@
         "consumer": 1
       },
       "rationale": "Google Places and Claude combine venue polling with group decisions, while the repository has zero stars and no later commits.",
-      "confidence": 0.96
+      "confidence": 0.96,
+      "input_hash": "b14c708e8bb8d1822a585421a3f1e02a0f6c2194ce0b84869e42ec12b9f13190"
     },
     {
       "id": "devpost:clearpicture",
@@ -2360,7 +2503,8 @@
         "consumer": 0.8
       },
       "rationale": "AI gathers symptom evidence for clinician briefs rather than diagnosis, with no repository evidence supplied.",
-      "confidence": 0.86
+      "confidence": 0.86,
+      "input_hash": "1a4aa5896d922f9ee716fd2317b08638e1b2e374a06408dc9c09b1be70e5dc24"
     },
     {
       "id": "devpost:miku",
@@ -2376,7 +2520,8 @@
         "consumer": 1
       },
       "rationale": "AI interprets conversations and drafts relationship replies, with no public repository evidence supplied.",
-      "confidence": 0.93
+      "confidence": 0.93,
+      "input_hash": "da3c347636f9cdb674bbfac1d1c7c17ce30f8404d7a5b81d7fcd99fa8145eab6"
     },
     {
       "id": "devpost:styleverse-o4r9le",
@@ -2392,7 +2537,8 @@
         "consumer": 1
       },
       "rationale": "AI virtual try-on supports explicitly revenue-oriented social commerce through fal.ai, while repository stars and later commits are zero.",
-      "confidence": 0.96
+      "confidence": 0.96,
+      "input_hash": "d9eb84b71af8e26820ad846699ec9e8192077f3a51b03666c2d1a898a4a42e3a"
     },
     {
       "id": "devpost:handyandy",
@@ -2408,7 +2554,8 @@
         "consumer": 0.95
       },
       "rationale": "MediaPipe and 3D graphics guide hand rehabilitation without demonstrated novel vision research, with one star and no later commits.",
-      "confidence": 0.92
+      "confidence": 0.92,
+      "input_hash": "ff244a0b53b9ee05e822913b35a17924fdbcf15fbcf3f77ee38cb473eda9584b"
     },
     {
       "id": "devpost:auto-triage",
@@ -2424,7 +2571,8 @@
         "consumer": 0.9
       },
       "rationale": "AI symptom triage and hospital routing are claimed, but diagnostic accuracy and public repository momentum are not evidenced.",
-      "confidence": 0.86
+      "confidence": 0.86,
+      "input_hash": "419aad4346bf1fd3d0b6b2a4a5cdb9a9ee229f29692c9d740950193237b019f1"
     },
     {
       "id": "devpost:cleardose-0cy4qu",
@@ -2440,7 +2588,8 @@
         "consumer": 0.9
       },
       "rationale": "Compound-interaction and biomarker safety motivate the project, but the excerpt lacks technical validation and repository evidence.",
-      "confidence": 0.69
+      "confidence": 0.69,
+      "input_hash": "fad3bdf179add74bbb0a33526bfda289209a86f0a68d670bf8f4c400a16b0102"
     },
     {
       "id": "devpost:manus-hprc93",
@@ -2456,7 +2605,8 @@
         "consumer": 1
       },
       "rationale": "AI translates NHS letters into summaries and action checklists, with no public repository evidence supplied.",
-      "confidence": 0.94
+      "confidence": 0.94,
+      "input_hash": "2c050769955cf4c37af1fd86bfd7da1f2490fef19de20e33a728869dea5e9c68"
     },
     {
       "id": "devpost:sorted-it",
@@ -2472,7 +2622,8 @@
         "consumer": 1
       },
       "rationale": "Consumer group planning is clear, but AI tooling does not establish runtime AI and no repository evidence is supplied.",
-      "confidence": 0.72
+      "confidence": 0.72,
+      "input_hash": "b8dd26d87258be7340d3dc9f9da0e301fa85e79c062f5d751f863e27869ccd5a"
     },
     {
       "id": "devpost:blindbite",
@@ -2488,7 +2639,8 @@
         "consumer": 1
       },
       "rationale": "AI-enriched dining recommendations and social chat are explicit, while the repository has zero stars and no post-event commits.",
-      "confidence": 0.9
+      "confidence": 0.9,
+      "input_hash": "958e920ea950c0589863d0dc97ea01b83dd184c01fff5c7e449f37a027133745"
     },
     {
       "id": "devpost:maternify",
@@ -2504,7 +2656,8 @@
         "consumer": 0.8
       },
       "rationale": "Multilingual maternity communication is the core use case, with AI tools listed but no repository momentum evidence.",
-      "confidence": 0.8
+      "confidence": 0.8,
+      "input_hash": "2c31346a2e19d966233a123884bd33bcaad81c3adf60ea06b01e5eb616407d23"
     },
     {
       "id": "devpost:circle-cun9pd",
@@ -2520,7 +2673,8 @@
         "consumer": 0.9
       },
       "rationale": "AI-led student mental-health groups are explicit, but zero stars and no post-event commits indicate minimal public momentum.",
-      "confidence": 0.93
+      "confidence": 0.93,
+      "input_hash": "8b612c8dd468e951bcdb04201726baf7d7c793222ab0c26a2cf5ad85c273d1f5"
     },
     {
       "id": "devpost:verdict-tu42jq",
@@ -2536,7 +2690,8 @@
         "consumer": 1
       },
       "rationale": "The agent infers group preferences and offers bill splitting, with no supplied repository evidence.",
-      "confidence": 0.85
+      "confidence": 0.85,
+      "input_hash": "3057a90d8adc45959cb8b2d66247917ed9c838b2d0cd7869e3ebe9b7e223f39b"
     },
     {
       "id": "devpost:mindmyway",
@@ -2552,7 +2707,8 @@
         "consumer": 0.85
       },
       "rationale": "AI mental-health monitoring and GP summaries are described without research validation, and repository activity shows no post-event commits.",
-      "confidence": 0.88
+      "confidence": 0.88,
+      "input_hash": "e243574a9707c001cd4c3df863247d7aa85e8e6d588cf682fe05511b3944055e"
     },
     {
       "id": "devpost:marge-ed3q54",
@@ -2568,7 +2724,8 @@
         "consumer": 0.8
       },
       "rationale": "Sleep-apnoea preparation combines oxygen readings, scoring and AI letters, but novel sensing is unproven and repository momentum is minimal.",
-      "confidence": 0.85
+      "confidence": 0.85,
+      "input_hash": "6c8bc51f38fbb73f24b0fe93f4b92917471370a91b9c02fb4c521c1fed76f9af"
     },
     {
       "id": "devpost:find-your-flock",
@@ -2584,7 +2741,8 @@
         "consumer": 1
       },
       "rationale": "Daily photo-based bird identities target social engagement, but AI implementation and repository momentum are unclear.",
-      "confidence": 0.67
+      "confidence": 0.67,
+      "input_hash": "88252ecbb86b3c44e2fc32949625382b9f22e1f79d0bb2e84cc8d7e67da24986"
     },
     {
       "id": "devpost:careclarity",
@@ -2600,7 +2758,8 @@
         "consumer": 0.85
       },
       "rationale": "Healthcare-letter interpretation uses a GLM-based stack, with zero stars and no post-event commits.",
-      "confidence": 0.88
+      "confidence": 0.88,
+      "input_hash": "789559a6aab0c3a761d9beca0fa4eee109e7f3adaef04062bf9f62a2f58f19be"
     },
     {
       "id": "devpost:hos-ai-front-desk-for-nhs-primary-care",
@@ -2616,7 +2775,8 @@
         "consumer": 0.15
       },
       "rationale": "An AI phone-intake workflow serves GP staff, but commercial intent is unstated and repository momentum is minimal.",
-      "confidence": 0.89
+      "confidence": 0.89,
+      "input_hash": "0c6e74717b1d52695104c0086e2c810e63374dd825e2fe2653ecb9679321862d"
     },
     {
       "id": "devpost:loop-in",
@@ -2632,7 +2792,8 @@
         "consumer": 1
       },
       "rationale": "An AI bandleader supports collaborative beatboxing, though the listed design tools and absent repository leave implementation uncertain.",
-      "confidence": 0.72
+      "confidence": 0.72,
+      "input_hash": "826f76e5d3bbe79b8fc0f4d680567baefbdd07730e731ec1bfcebbe9dbab45f4"
     },
     {
       "id": "devpost:meeteat-group-dining-recommender",
@@ -2648,7 +2809,8 @@
         "consumer": 1
       },
       "rationale": "GLM-powered group restaurant selection is explicit, but UK market targeting does not establish monetization and repository momentum is minimal.",
-      "confidence": 0.9
+      "confidence": 0.9,
+      "input_hash": "2e8b3a68b71fd00620012b1777b5bfd657d6ddaab9e177ed438ee68c2959d799"
     },
     {
       "id": "devpost:ovara",
@@ -2664,7 +2826,8 @@
         "consumer": 0.9
       },
       "rationale": "An AI companion targets PCOS and endometriosis care, without demonstrated scientific novelty or post-event repository activity.",
-      "confidence": 0.86
+      "confidence": 0.86,
+      "input_hash": "e814c6f15bfae5fbd4d9938b0a1dba7ae6fbd540da670646ee525c40e401aff9"
     },
     {
       "id": "devpost:shakeshake",
@@ -2680,7 +2843,8 @@
         "consumer": 1
       },
       "rationale": "AI planning, matching and chat companions serve social discovery, with zero stars and no post-event commits.",
-      "confidence": 0.9
+      "confidence": 0.9,
+      "input_hash": "d28862b9f386ff638bcbf8f4d1337e407a21990e131e83778e6268ee096202bb"
     },
     {
       "id": "devpost:sheard",
@@ -2696,7 +2860,8 @@
         "consumer": 0.85
       },
       "rationale": "AI maternity conversations produce clinician summaries and NHS navigation, but repository momentum metrics are absent.",
-      "confidence": 0.84
+      "confidence": 0.84,
+      "input_hash": "e0fd13f6f25be7352bf810316c4393e2d227b773e5928eed1633b4e0536fce28"
     },
     {
       "id": "devpost:baj",
@@ -2712,7 +2877,8 @@
         "consumer": 0.9
       },
       "rationale": "Personalized early health-pattern detection is proposed with AI APIs, but scientific novelty and repository momentum are unsubstantiated.",
-      "confidence": 0.74
+      "confidence": 0.74,
+      "input_hash": "fc54dc5929f525e27fb07cd2054725d5158fdfd1d82c8c4ef3dbe27f4fa16b92"
     },
     {
       "id": "devpost:67-sq1j8c",
@@ -2728,7 +2894,8 @@
         "consumer": 1
       },
       "rationale": "An AI character judges and roasts group-chat arguments, with no public repository evidence supplied.",
-      "confidence": 0.88
+      "confidence": 0.88,
+      "input_hash": "48a3fc2b417330c326c232bcefade8e1cfc33273192bb9547270a7999a028cc9"
     },
     {
       "id": "devpost:the-lore-your-group-chat-scored-by-ai",
@@ -2744,7 +2911,8 @@
         "consumer": 1
       },
       "rationale": "AI turns group conversations into evolving character scores, but no repository momentum evidence is available.",
-      "confidence": 0.9
+      "confidence": 0.9,
+      "input_hash": "b5780afa7f4da54736122a860facd4b3a76c43f9469087fe7435e75fc5733258"
     },
     {
       "id": "devpost:neuralscreen",
@@ -2760,7 +2928,8 @@
         "consumer": 0.8
       },
       "rationale": "Passive digital phenotyping suggests research-oriented mental-health sensing, but implementation validation and repository evidence are missing.",
-      "confidence": 0.7
+      "confidence": 0.7,
+      "input_hash": "49bdc02f23612aa7554aa19374a209a58764cbe65794d050fb55b0847dbdb874"
     },
     {
       "id": "devpost:local-news-pipeline",
@@ -2776,7 +2945,8 @@
         "consumer": 0.45
       },
       "rationale": "Cowork automates newsroom research, writing and publishing as an explicit industry workflow, but no repository momentum is supplied.",
-      "confidence": 0.82
+      "confidence": 0.82,
+      "input_hash": "8b0d95f7e1ba5e9925931ae74adfb1dd901e3605d6e95ec1a1991a002a22d034"
     },
     {
       "id": "devpost:maluma",
@@ -2792,7 +2962,8 @@
         "consumer": 0.6
       },
       "rationale": "Student check-ins and Haiku analysis support university wellbeing staff, but nationwide positioning is not repository traction.",
-      "confidence": 0.85
+      "confidence": 0.85,
+      "input_hash": "eed6cbc49288a9f87d6baa38d1ab90f2e4caf1fc08601b59caa70e4cf199414f"
     },
     {
       "id": "devpost:same-room",
@@ -2808,7 +2979,8 @@
         "consumer": 1
       },
       "rationale": "API-based event matching and a D3 room visualization show no deeptech novelty, and the zero-star repository lacks continuation data.",
-      "confidence": 0.9
+      "confidence": 0.9,
+      "input_hash": "25914e51baaa2a5fee47548b18c2e18fdfbb808aad2953e913a231c093b1e80c"
     },
     {
       "id": "devpost:pip-ur8vt5",
@@ -2824,7 +2996,8 @@
         "consumer": 1
       },
       "rationale": "Student interest matching explicitly supports a GTM growth target, but that target is not traction and repository activity is minimal.",
-      "confidence": 0.86
+      "confidence": 0.86,
+      "input_hash": "e35477601d041ac781254e7038caf8074219e2bbb22173514b23ea57a89c1926"
     },
     {
       "id": "devpost:tribe-am6b4s",
@@ -2840,7 +3013,8 @@
         "consumer": 1
       },
       "rationale": "AI-derived personas match users to communities, with zero stars and no post-event commits despite product positioning.",
-      "confidence": 0.9
+      "confidence": 0.9,
+      "input_hash": "d9fa53f7140be7e58a9a9d5f13383fa2cf032b4f8647f452c9d133e4cde71c4e"
     },
     {
       "id": "devpost:usaid-mit125",
@@ -2856,7 +3030,8 @@
         "consumer": 1
       },
       "rationale": "LLM-generated personal future scenarios are ordinary AI integration, and the repository shows no post-event momentum.",
-      "confidence": 0.9
+      "confidence": 0.9,
+      "input_hash": "89678a7cdeb7af4293326a9b9304e80f8d1e31820b3444a9018dfbb9658415b0"
     },
     {
       "id": "devpost:baseline-6270zn",
@@ -2872,7 +3047,8 @@
         "consumer": 0.8
       },
       "rationale": "Typing, voice and eye tests suggest neurological signal engineering without clinical validation, while one star and no follow-up commits show low momentum.",
-      "confidence": 0.85
+      "confidence": 0.85,
+      "input_hash": "a4eac70be867ab29415d439396b1d4dfe7014cec11e8eafe1f4cb795d3b951dc"
     },
     {
       "id": "devpost:wasted-jz9neq",
@@ -2888,7 +3064,8 @@
         "consumer": 1
       },
       "rationale": "Voice and motion check-ins form a social party game rather than validated health assessment, with no repository evidence.",
-      "confidence": 0.8
+      "confidence": 0.8,
+      "input_hash": "4c13cfa5d133eed9eed1a42529c8cf7749854dc4565abe27dcf5cde34ade4229"
     },
     {
       "id": "devpost:mediverify-pro-hgeiqt",
@@ -2904,7 +3081,8 @@
         "consumer": 0.5
       },
       "rationale": "Pharmaceutical inventory management and consumer serial verification are explicit business workflows, but the repository has no post-event commits or stars.",
-      "confidence": 0.84
+      "confidence": 0.84,
+      "input_hash": "e30d4317da0b29409a688c3338fe0a547d93ee9752febf7663462f8a85542b92"
     },
     {
       "id": "devpost:clearhead-wx6rm9",
@@ -2920,7 +3098,8 @@
         "consumer": 0.85
       },
       "rationale": "Student support navigation is clear, but Cursor-based development alone does not establish runtime AI and repository momentum is minimal.",
-      "confidence": 0.8
+      "confidence": 0.8,
+      "input_hash": "00aad4608681e9707998e76dde9a29c8032f2335c814c2eddb0410050251a77c"
     },
     {
       "id": "devpost:modelai-bodycheck",
@@ -2936,7 +3115,8 @@
         "consumer": 0.9
       },
       "rationale": "Wearable-signal interpretation supports health guidance, but novel hardware or validated research is not shown and repository momentum is minimal.",
-      "confidence": 0.84
+      "confidence": 0.84,
+      "input_hash": "8d662cd09899780223089db3e46647c134a90848d0fa1542f70c01d7ac5b0423"
     },
     {
       "id": "devpost:plainly-35",
@@ -2952,7 +3132,8 @@
         "consumer": 0.9
       },
       "rationale": "AI simplifies photographed or pasted NHS letters into actions, with no supplied repository evidence.",
-      "confidence": 0.88
+      "confidence": 0.88,
+      "input_hash": "dff3f072dfc466228a2b213572bb1be2cc9cfc8b6f34ab83e8c9d8785745d932"
     },
     {
       "id": "devpost:nhs-pathfinder",
@@ -2968,7 +3149,8 @@
         "consumer": 0.9
       },
       "rationale": "An AI assistant interprets NHS letters and test destinations, while zero stars and no follow-up commits indicate minimal momentum.",
-      "confidence": 0.9
+      "confidence": 0.9,
+      "input_hash": "963454e3ca2b44b0168bc2ed447c3df5aa6885fa18f1424f936be522db650889"
     },
     {
       "id": "devpost:settled-0zeohv",
@@ -2984,7 +3166,8 @@
         "consumer": 1
       },
       "rationale": "GLM handles group planning and bill settlement, but combinatorial framing alone establishes no research novelty and no repository evidence is supplied.",
-      "confidence": 0.85
+      "confidence": 0.85,
+      "input_hash": "d8f28e129daf36ef95593ca7ed74a46d3559e7584cf5fde1885a3dc3530f035c"
     },
     {
       "id": "devpost:deen-duel",
@@ -3000,7 +3183,8 @@
         "consumer": 1
       },
       "rationale": "Multiplayer Islamic trivia includes AI quizzes and tutoring, with no repository momentum evidence supplied.",
-      "confidence": 0.9
+      "confidence": 0.9,
+      "input_hash": "2533a8e3c4e32be81a14082997914902db9324f03828458ddd761feecf965cee"
     },
     {
       "id": "devpost:sanabel",
@@ -3016,7 +3200,8 @@
         "consumer": 0.8
       },
       "rationale": "Community pledges and donations explicitly serve charity, but the supplied repository has no momentum metrics.",
-      "confidence": 0.9
+      "confidence": 0.9,
+      "input_hash": "aa72f6b5b67c61816e224eea76dfbc8db31d8265df6f0aad5d5557dc07c2d62c"
     },
     {
       "id": "devpost:faster-8c4rme",
@@ -3032,7 +3217,8 @@
         "consumer": 0.25
       },
       "rationale": "A Raspberry Pi multilingual triage kiosk adds hardware integration, but clinical novelty is unproven and repository momentum is minimal.",
-      "confidence": 0.86
+      "confidence": 0.86,
+      "input_hash": "0fc109e560247c20dde3b9bc886dcac448241a3e9d583b3c99cc6a440d3e89de"
     },
     {
       "id": "devpost:basirah",
@@ -3048,7 +3234,8 @@
         "consumer": 0.7
       },
       "rationale": "A humanitarian crisis globe explicitly promotes charitable donations, with no supplied AI evidence or repository momentum metrics.",
-      "confidence": 0.85
+      "confidence": 0.85,
+      "input_hash": "464c69ae03448114092c35c2e0ce90e048e6f2d50ea8aab947f07a4aec18154f"
     },
     {
       "id": "devpost:bid-tracker",
@@ -3064,7 +3251,8 @@
         "consumer": 0.1
       },
       "rationale": "A Java desktop application tracks charity auctions and checkouts, but repository momentum metrics are absent.",
-      "confidence": 0.92
+      "confidence": 0.92,
+      "input_hash": "53b99dbaa9b78b1a88e0789285c1be0236ab53dc2261aba487dd7dde664e4a2d"
     },
     {
       "id": "devpost:deenstudio",
@@ -3080,7 +3268,8 @@
         "consumer": 0.9
       },
       "rationale": "OpenAI-powered Quran video generation serves creators without explicit monetization, and the repository has no stars or post-event commits.",
-      "confidence": 0.88
+      "confidence": 0.88,
+      "input_hash": "30294b4bebc0d6018e92a76edbbc29735699f5e79c21fe111f89b1a8bf290252"
     },
     {
       "id": "devpost:sakinah-compass",
@@ -3096,7 +3285,8 @@
         "consumer": 1
       },
       "rationale": "A browser-based spiritual reflection and gratitude companion has no stated AI functionality or supplied repository evidence.",
-      "confidence": 0.9
+      "confidence": 0.9,
+      "input_hash": "bfcb1cf001910a7ca258e9baaaa90825db03447983a79c1925fd0593b33b5d83"
     },
     {
       "id": "devpost:socratic-anchor",
@@ -3112,7 +3302,8 @@
         "consumer": 0.85
       },
       "rationale": "An AI-guided creative reflection workspace uses standard web tools, with zero stars and no post-event commits.",
-      "confidence": 0.86
+      "confidence": 0.86,
+      "input_hash": "7e17d0ab4060a430e8e95c161f5b01b31dfb3af643931eba0db0fef9eb167d42"
     },
     {
       "id": "devpost:ward-assistant",
@@ -3128,7 +3319,8 @@
         "consumer": 0.95
       },
       "rationale": "A Claude-powered career advisor generates skills plans and CVs, but no repository momentum evidence is supplied.",
-      "confidence": 0.9
+      "confidence": 0.9,
+      "input_hash": "00e5179a9b09b9112b93753aac336824f7c191c22d0c34fb2c95a71fffd5891c"
     },
     {
       "id": "devpost:asl-interpreter-nik73x",
@@ -3144,7 +3336,8 @@
         "consumer": 0.8
       },
       "rationale": "Real-time sign-to-speech uses computer-vision libraries, but novel recognition research is unproven and repository momentum is minimal.",
-      "confidence": 0.8
+      "confidence": 0.8,
+      "input_hash": "07f5c61321a5e0e1bbfd45e44bbd31d815f817bb87e721403ea6dc58afc6af73"
     },
     {
       "id": "devpost:pomo-pal",
@@ -3160,7 +3353,8 @@
         "consumer": 1
       },
       "rationale": "A cat-themed study timer adds breathing and wellbeing prompts, while Claude tooling alone does not establish runtime AI and no repository is supplied.",
-      "confidence": 0.85
+      "confidence": 0.85,
+      "input_hash": "f1e83d7c1299f313b3bb994b6e0d4b8dd0a7279a8d53e611955d5a25b97e9e90"
     },
     {
       "id": "devpost:no-drama-news",
@@ -3176,7 +3370,8 @@
         "consumer": 0.95
       },
       "rationale": "Gemini analyzes news claims and tone, with one post-event commit and zero stars indicating limited public continuation.",
-      "confidence": 0.93
+      "confidence": 0.93,
+      "input_hash": "437367086880fcc79b1233b6d21a0650c53ee611bd4b584e59ce6b159ffc35c7"
     },
     {
       "id": "devpost:viva-eating-disorder-recovery-support",
@@ -3192,7 +3387,8 @@
         "consumer": 0.9
       },
       "rationale": "A recovery-focused browser extension filters triggering content, but classification details are limited and repository momentum is minimal.",
-      "confidence": 0.8
+      "confidence": 0.8,
+      "input_hash": "20baf59c8044d308fb788e6f5a09f294fe0680b0896e574621eb8f8818c356ae"
     },
     {
       "id": "devpost:biaslens-s0omz7",
@@ -3208,7 +3404,8 @@
         "consumer": 0
       },
       "rationale": "A proposed pre-model clinical bias safety layer targets ML workflows, but an HTML-only stack and absent repository leave research implementation uncertain.",
-      "confidence": 0.68
+      "confidence": 0.68,
+      "input_hash": "cd62a5413d2074d492f5e9bb7e1675c7bb4cfed665cb92490a82b0a4189eddfa"
     },
     {
       "id": "devpost:council-connect-d0e3b7",
@@ -3224,7 +3421,8 @@
         "consumer": 0.7
       },
       "rationale": "Residents report and upvote civic issues without stated charitable status or AI functionality, and the repository shows minimal momentum.",
-      "confidence": 0.9
+      "confidence": 0.9,
+      "input_hash": "a168354555e8a091e76cae0709ddcbf28bbceccf16d1029b187cff7efd59d789"
     },
     {
       "id": "devpost:ayuda-bvwqks",
@@ -3240,7 +3438,8 @@
         "consumer": 0.3
       },
       "rationale": "WhatsApp crisis reporting and NASA fire data support disaster resilience, but nonprofit status and runtime AI are unstated and repository momentum is minimal.",
-      "confidence": 0.8
+      "confidence": 0.8,
+      "input_hash": "65489245c0512fe18ed9a15d5feca7ae8b34ab04902c974a1fd0fddb471a5368"
     },
     {
       "id": "devpost:apotek-ai",
@@ -3256,7 +3455,8 @@
         "consumer": 0.1
       },
       "rationale": "Claude-powered pharmacy inventory and dispensing guidance explicitly serve independent businesses, but the pharmacy market size is not traction and no repository is supplied.",
-      "confidence": 0.9
+      "confidence": 0.9,
+      "input_hash": "0e29e774a1e10e5afc88b79e4dd823ea482cb72aa4c058ab56055955e7c02048"
     },
     {
       "id": "devpost:firstsignal",
@@ -3272,7 +3472,8 @@
         "consumer": 0.1
       },
       "rationale": "Claude structures field observations into outbreak alerts, but repository evidence and commercial intent are absent.",
-      "confidence": 0.85
+      "confidence": 0.85,
+      "input_hash": "bd47684c3d92e969d273651a6c24f339a2cbded36bd04e548070f07f1e7bb5df"
     },
     {
       "id": "devpost:the-living-recipe",
@@ -3288,7 +3489,8 @@
         "consumer": 1
       },
       "rationale": "A Claude-built cooking guide emphasizes cultural context, with no repository or business-model evidence.",
-      "confidence": 0.75
+      "confidence": 0.75,
+      "input_hash": "7f59751bc1122859f3e98d8f562864b766cc607d8a480e53db8a84b4527eb26b"
     },
     {
       "id": "devpost:openclaw-security-quest",
@@ -3304,7 +3506,8 @@
         "consumer": 0.1
       },
       "rationale": "Gamified agent-security auditing is developer tooling, with no supplied repository momentum or novel research.",
-      "confidence": 0.85
+      "confidence": 0.85,
+      "input_hash": "98423525361095c9c5643b09cc966ae27f9ec3e0a539b6b7fc8428d8b8500524"
     },
     {
       "id": "devpost:voltplan",
@@ -3320,7 +3523,8 @@
         "consumer": 0.7
       },
       "rationale": "AI-generated hardware plans support engineering education rather than demonstrated hardware innovation; the repository has no stars or follow-up commits.",
-      "confidence": 0.87
+      "confidence": 0.87,
+      "input_hash": "70c1ea3219e98ca24a65a1463906ec6fcbfb3411d6861582561e7899472b358c"
     },
     {
       "id": "devpost:gymsurfing",
@@ -3336,7 +3540,8 @@
         "consumer": 1
       },
       "rationale": "Gym-buddy matching targets travelers, without explicit AI or commercial intent and with no repository momentum.",
-      "confidence": 0.9
+      "confidence": 0.9,
+      "input_hash": "2620a91f349918cc61198664b3ef527bf6d9396113fa91b698fcb47f9ed14dc9"
     },
     {
       "id": "devpost:moodmate-ai-powered-wellness-through-music",
@@ -3352,7 +3557,8 @@
         "consumer": 1
       },
       "rationale": "Heart-rate-responsive music targets student wellbeing, but implementation and repository evidence are limited.",
-      "confidence": 0.66
+      "confidence": 0.66,
+      "input_hash": "74dd69af1960986db6579a967c933e077e411e1a06db4c9d485ff70a590eb654"
     },
     {
       "id": "devpost:patalert",
@@ -3368,7 +3574,8 @@
         "consumer": 0.1
       },
       "rationale": "Fashion-brand patent screening integrates Claude vision and USPTO data, with two follow-up commits but no stars.",
-      "confidence": 0.94
+      "confidence": 0.94,
+      "input_hash": "7120fe663fc7765d6d37233b06fbcaa2892ce602574999669cc2198c85a18a9d"
     },
     {
       "id": "devpost:day-1-at-a-startup",
@@ -3384,7 +3591,8 @@
         "consumer": 0.8
       },
       "rationale": "An AI software-career simulator serves students, while the repository shows no stars or follow-up commits.",
-      "confidence": 0.88
+      "confidence": 0.88,
+      "input_hash": "5cebddf9833d900cc9c20d1809c8fc1206be4816789a0263f9a1228f08f6b3bf"
     },
     {
       "id": "devpost:claudecare",
@@ -3400,7 +3608,8 @@
         "consumer": 0.8
       },
       "rationale": "ClaudeCare simplifies patient instructions using existing AI services, with no demonstrated repository momentum.",
-      "confidence": 0.88
+      "confidence": 0.88,
+      "input_hash": "15119dcb86cc1c82491f4fee38f1656538a51e28de9233d39a38527ffde3b4ed"
     },
     {
       "id": "devpost:genai-for-upskilling-genz-in-mission-critical-workflows",
@@ -3416,7 +3625,8 @@
         "consumer": 0.2
       },
       "rationale": "LLM simulations explicitly train professional auditors, though no repository evidence supports public momentum.",
-      "confidence": 0.83
+      "confidence": 0.83,
+      "input_hash": "ce2c69332aaa45c98a08d8d22ca08c771a5aacd066790145c061acb273e83e38"
     },
     {
       "id": "devpost:bluum-lqp0kr",
@@ -3432,7 +3642,8 @@
         "consumer": 0.2
       },
       "rationale": "Private-market intelligence targets advisors and M&A firms, but the repository has no stars or follow-up commits.",
-      "confidence": 0.94
+      "confidence": 0.94,
+      "input_hash": "19576386ab810ba25bd495f86ef7d76c6a0f061f100f99baaac5510bc74baff9"
     },
     {
       "id": "devpost:carecompanion-e42lcw",
@@ -3448,7 +3659,8 @@
         "consumer": 0.9
       },
       "rationale": "Offline medical AI uses local inference and adaptation tooling, but free access does not establish nonprofit status and repository momentum is absent.",
-      "confidence": 0.85
+      "confidence": 0.85,
+      "input_hash": "2ce98f3fc63436fc724ec437a753cce1475a518f96b9cc72d2dc394395e21c0a"
     },
     {
       "id": "devpost:physio-for-you",
@@ -3464,7 +3676,8 @@
         "consumer": 0.9
       },
       "rationale": "On-device pose estimation scores rehabilitation movements using existing models, with no repository or validation evidence supplied.",
-      "confidence": 0.86
+      "confidence": 0.86,
+      "input_hash": "53d9a64d6fb95dc41fad45ae0631b3f449b7127affb1da569a7b9bc0c69760e0"
     },
     {
       "id": "devpost:cakeui",
@@ -3480,7 +3693,8 @@
         "consumer": 0.8
       },
       "rationale": "Behavior-driven interface simplification aids older users, but AI implementation and repository momentum remain unclear.",
-      "confidence": 0.72
+      "confidence": 0.72,
+      "input_hash": "897a8f95061431db3723d4be8171a21511e434f6d20160e0a4cab550a5e04719"
     },
     {
       "id": "devpost:anisketch",
@@ -3496,7 +3710,8 @@
         "consumer": 0.3
       },
       "rationale": "AI sketch cleanup explicitly supports anime studio workflows, without repository evidence or demonstrated model novelty.",
-      "confidence": 0.86
+      "confidence": 0.86,
+      "input_hash": "3a9bb50a17e6932f485b2d661648b292cc4e1536ae0d87f1c282b0d06f5a33da"
     },
     {
       "id": "devpost:consonance-ai-powered-clarity-for-complex-debates",
@@ -3512,7 +3727,8 @@
         "consumer": 0.8
       },
       "rationale": "LLM summaries organize public policy arguments, while the repository shows no stars or follow-up commits.",
-      "confidence": 0.91
+      "confidence": 0.91,
+      "input_hash": "7c8915da2e65ac6be712ef8c155b7678fd18030d3cca9845e9d0efb70a31a17d"
     },
     {
       "id": "devpost:mymento",
@@ -3528,7 +3744,8 @@
         "consumer": 1
       },
       "rationale": "AI prompts and historical context support family storytelling, with no repository or explicit business model supplied.",
-      "confidence": 0.85
+      "confidence": 0.85,
+      "input_hash": "5ffbe5d1aa28d1d253e5a23b0ad630564ea38b40902730778459f24fc31beebe"
     },
     {
       "id": "devpost:spaces-j5dtbk",
@@ -3544,7 +3761,8 @@
         "consumer": 0.5
       },
       "rationale": "Participatory architecture is described vaguely, and Claude-assisted construction does not establish runtime AI or repository momentum.",
-      "confidence": 0.48
+      "confidence": 0.48,
+      "input_hash": "ff4619affe5548b9cf456abb90989a83a27bfc90ec733dfd62d7f65ff51764ae"
     },
     {
       "id": "devpost:promise-tracker",
@@ -3560,7 +3778,8 @@
         "consumer": 0.8
       },
       "rationale": "AI-assisted civic research compares political promises with public records, but no repository evidence is supplied.",
-      "confidence": 0.86
+      "confidence": 0.86,
+      "input_hash": "8aaf9d3c2da703fedb40ad20061824469f976cb0b94db304c9f9373152510d25"
     },
     {
       "id": "devpost:companion-8s0e4b",
@@ -3576,7 +3795,8 @@
         "consumer": 1
       },
       "rationale": "Behavioral signals feed Claude-based stress assessments, without supplied clinical validation or repository momentum.",
-      "confidence": 0.89
+      "confidence": 0.89,
+      "input_hash": "880fdaff3b5a9979cdb21769f9913a63d34b2606726d53cc83bf3706826281c3"
     },
     {
       "id": "devpost:careroute-j4nd0s",
@@ -3592,7 +3812,8 @@
         "consumer": 0.9
       },
       "rationale": "NHS-oriented AI triage routes users toward care, but its safety claims and public momentum lack repository evidence.",
-      "confidence": 0.8
+      "confidence": 0.8,
+      "input_hash": "9c79a64f2f073c4b853392aa483b6fc92b8e34f0885598748756e093c57408a2"
     },
     {
       "id": "devpost:repsense-ai",
@@ -3608,7 +3829,8 @@
         "consumer": 1
       },
       "rationale": "Computer-vision exercise feedback and AI nutrition planning target consumers, without repository evidence or demonstrated research novelty.",
-      "confidence": 0.8
+      "confidence": 0.8,
+      "input_hash": "00c0b4556709eab69e16a9caa6a38ec8f5779e87ad1e961834a26dd352356921"
     },
     {
       "id": "devpost:pathora-c1as87",
@@ -3624,7 +3846,8 @@
         "consumer": 0.1
       },
       "rationale": "Clinical evidence synthesis integrates Claude and PubMed, with no explicit business model or repository momentum.",
-      "confidence": 0.91
+      "confidence": 0.91,
+      "input_hash": "5af593e5bfe622e05be386271e05dc6d5bd9f70070cc4c6b63d5e1eeb0806e20"
     },
     {
       "id": "devpost:let-em-cook-vsab7g",
@@ -3640,7 +3863,8 @@
         "consumer": 1
       },
       "rationale": "Cooking rewards use redeemable crypto tokens and promote reduced delivery waste, but AI details and repository momentum are missing.",
-      "confidence": 0.77
+      "confidence": 0.77,
+      "input_hash": "258b032d65069a5c2eeaba5d69c33fc634cc7f058720e9b3c654ae99c5839000"
     },
     {
       "id": "devpost:aegis-z1jfev",
@@ -3656,7 +3880,8 @@
         "consumer": 0.3
       },
       "rationale": "Geopolitical economic scenarios combine public data APIs, but the AI label lacks implementation detail and no repository is supplied.",
-      "confidence": 0.72
+      "confidence": 0.72,
+      "input_hash": "3fd4873996fbe4ef1d48983cf3daadbb05e467efec48af57a177c200d745faf1"
     },
     {
       "id": "devpost:genostack",
@@ -3672,7 +3897,8 @@
         "consumer": 0.3
       },
       "rationale": "Genomic profiles inform medication matching, though scientific novelty is unproven and the repository shows no momentum.",
-      "confidence": 0.76
+      "confidence": 0.76,
+      "input_hash": "f88c3f7ce9209799a6927bc03ccda3b8ae4b210197717b2884bb60a652ba2b73"
     },
     {
       "id": "devpost:darkfleet",
@@ -3688,7 +3914,8 @@
         "consumer": 0
       },
       "rationale": "Spatial data fusion and Claude briefs support illegal-fishing investigations, but existing-tool integration and zero repository momentum limit novelty evidence.",
-      "confidence": 0.9
+      "confidence": 0.9,
+      "input_hash": "148f1c77553b338bf3b7d47bf60ff1deef99a479a00e059e6285640b02c40c8a"
     },
     {
       "id": "devpost:whalewatcher",
@@ -3704,7 +3931,8 @@
         "consumer": 0.9
       },
       "rationale": "Claude translates exchange trade streams into financial lessons, with no repository evidence or explicit commercial model.",
-      "confidence": 0.87
+      "confidence": 0.87,
+      "input_hash": "6361319e10d183194cf2cd6973a1793dc016677bfad58c620f4c07d8f85dd1b5"
     },
     {
       "id": "devpost:wavelength-ct3y48",
@@ -3720,7 +3948,8 @@
         "consumer": 0.9
       },
       "rationale": "Adaptive academic reading targets ADHD and dyslexic students, while the listed dead repository lacks detailed momentum metrics.",
-      "confidence": 0.75
+      "confidence": 0.75,
+      "input_hash": "e3cf2b9c25644dad4aec851bd0c502e667c5ca332aaf7ba48fc8b5a0353be395"
     },
     {
       "id": "devpost:does-it-work-a4xy7m",
@@ -3736,7 +3965,8 @@
         "consumer": 0.7
       },
       "rationale": "Campus accessibility reporting proposes AI credibility scoring, but implementation and repository evidence are limited.",
-      "confidence": 0.76
+      "confidence": 0.76,
+      "input_hash": "287e7eea8cb9724887398719a76bee547cefeed877b24737a9e9202751fc4ff0"
     },
     {
       "id": "devpost:medi-scribe",
@@ -3752,7 +3982,8 @@
         "consumer": 0.8
       },
       "rationale": "Claude structures patient symptom histories before appointments, with no stars or post-event repository commits.",
-      "confidence": 0.92
+      "confidence": 0.92,
+      "input_hash": "8ff7fa1383dc2c1916be21f793e83acef46eb2bb3314d9b69c72f6b83ab00b91"
     },
     {
       "id": "devpost:cjp",
@@ -3768,7 +3999,8 @@
         "consumer": 1
       },
       "rationale": "Claude-guided oral history supports intergenerational storytelling, but the dead repository has no detailed momentum evidence.",
-      "confidence": 0.82
+      "confidence": 0.82,
+      "input_hash": "ae248730f5aebd93e10fc36bfd274fa2d51f4c87358941bbf2f3e3f9d61aa9c8"
     },
     {
       "id": "devpost:mission-groundwork",
@@ -3784,7 +4016,8 @@
         "consumer": 0.2
       },
       "rationale": "Mission Groundwork explicitly enables charity formation through generated organizational materials, with no repository momentum.",
-      "confidence": 0.85
+      "confidence": 0.85,
+      "input_hash": "d8418f635235d7c2b3d3b0813999ad1b088290dd5a81499656dbea9f417b79cf"
     },
     {
       "id": "devpost:nura-73zbm8",
@@ -3800,7 +4033,8 @@
         "consumer": 0.8
       },
       "rationale": "Avatar therapy integrates third-party biometrics and voice APIs, while one star and no follow-up commits indicate minimal momentum.",
-      "confidence": 0.9
+      "confidence": 0.9,
+      "input_hash": "f36a76e66c03db7d582a11d9782b5ef08b6b17951606b2e1b15e79a46b8dcd7f"
     },
     {
       "id": "devpost:bridging-the-gap-8q2gwy",
@@ -3816,7 +4050,8 @@
         "consumer": 0.8
       },
       "rationale": "LLMs explain academic papers to underserved students, with no evidence of technical novelty or repository momentum.",
-      "confidence": 0.87
+      "confidence": 0.87,
+      "input_hash": "2e86087c8bd0aa8314c49e37819f247738b99a647e441ff604d7e9a6c8ebb0d1"
     },
     {
       "id": "devpost:videovoice",
@@ -3832,7 +4067,8 @@
         "consumer": 0.9
       },
       "rationale": "Educational video dubbing combines existing speech and voice-cloning models, while detailed repository momentum metrics are missing.",
-      "confidence": 0.85
+      "confidence": 0.85,
+      "input_hash": "93a10b62fd833b866b2959b4a450e5dfbb0b6e1725cc222877c9a72baf22d5d9"
     },
     {
       "id": "devpost:generative-music-composer",
@@ -3848,7 +4084,8 @@
         "consumer": 0.9
       },
       "rationale": "One-click evolving music is described sparsely, and Claude Code usage alone does not establish AI-powered generation.",
-      "confidence": 0.5
+      "confidence": 0.5,
+      "input_hash": "6215fa575ddc26b1b3126ecbee1d854c67d44ee68866f30081478b1e740dbb44"
     },
     {
       "id": "devpost:pennyfarething",
@@ -3864,7 +4101,8 @@
         "consumer": 1
       },
       "rationale": "Hybrid cycling-transit route optimization promotes cleaner commuting, with no explicit AI and no repository momentum.",
-      "confidence": 0.92
+      "confidence": 0.92,
+      "input_hash": "0c3658f5323c0304b8964895dd1256e40e8de5223c5dd96d2b1130b091618c15"
     },
     {
       "id": "devpost:yourpodcast",
@@ -3880,7 +4118,8 @@
         "consumer": 1
       },
       "rationale": "Existing AI services generate personalized podcasts, with four stars but no post-event commits indicating limited momentum.",
-      "confidence": 0.92
+      "confidence": 0.92,
+      "input_hash": "de831c44a158a8118eb897752644cf46b6ff9d3a894120320f4138c40348a3da"
     },
     {
       "id": "devpost:artsmart",
@@ -3896,7 +4135,8 @@
         "consumer": 0.9
       },
       "rationale": "A claimed trained vision network provides painting feedback, but training evidence is unverified and repository momentum metrics are incomplete.",
-      "confidence": 0.73
+      "confidence": 0.73,
+      "input_hash": "487ffdc432975e81ceb92ebbfd0f4fc28681d2705cebdd81634e78dcf7d4c6e1"
     },
     {
       "id": "devpost:greenarc",
@@ -3912,7 +4152,8 @@
         "consumer": 0.3
       },
       "rationale": "Urban greening scenarios estimate heat impacts and generate briefings, but modeling details are sparse and repository momentum is absent.",
-      "confidence": 0.77
+      "confidence": 0.77,
+      "input_hash": "48347f0f7d9fd495f961dec40cb065ec781b6977df4bfe14e21a6d3e71169b51"
     },
     {
       "id": "devpost:sovereign-atlas",
@@ -3928,7 +4169,8 @@
         "consumer": 0.5
       },
       "rationale": "Conflict decision support combines financial and social signals, while detailed implementation and repository momentum evidence remain limited.",
-      "confidence": 0.72
+      "confidence": 0.72,
+      "input_hash": "cb105e147abddfd7d5546a95352f2046476ed7619df34b0e635ef1883f9f5eac"
     },
     {
       "id": "devpost:reachout-rzwpfn",
@@ -3944,7 +4186,8 @@
         "consumer": 0.9
       },
       "rationale": "An AI Telegram bot helps graduates build job-search connections, without supplied repository evidence or explicit commercial intent.",
-      "confidence": 0.83
+      "confidence": 0.83,
+      "input_hash": "ce26eebc1949611c70caf3c810219ef5f692db1a783198227321837ea06c401f"
     },
     {
       "id": "devpost:classquest-871cdv",
@@ -3960,7 +4203,8 @@
         "consumer": 0.7
       },
       "rationale": "Teacher-managed curricula use AI explanations and multilingual access, but no repository or business-model evidence is supplied.",
-      "confidence": 0.81
+      "confidence": 0.81,
+      "input_hash": "2019ef297880319600211b5b864f3a1b2903729d2a1b8364be1757557bfc3844"
     },
     {
       "id": "devpost:axiom-labs-stablecoin-risk-intelligence-for-free",
@@ -3976,7 +4220,8 @@
         "consumer": 0.9
       },
       "rationale": "Free stablecoin risk scoring targets ordinary savers, but free access does not establish nonprofit status and repository momentum is absent.",
-      "confidence": 0.9
+      "confidence": 0.9,
+      "input_hash": "f46b00ba03c6acd39434672e73340546700813afcc9d9353224cf4ef9ad23d73"
     },
     {
       "id": "devpost:health-twin",
@@ -3992,7 +4237,8 @@
         "consumer": 1
       },
       "rationale": "Lifestyle tracking uses Claude-based insights, with one follow-up commit and no stars showing modest repository activity.",
-      "confidence": 0.92
+      "confidence": 0.92,
+      "input_hash": "81c22681f4530879f4472084eb52c91a3dcb070f6d138d9b137c7aa113f60db6"
     },
     {
       "id": "devpost:bridge56",
@@ -4008,7 +4254,8 @@
         "consumer": 0.8
       },
       "rationale": "Multilingual action planning supports refugee resettlement, but charitable status and public repository momentum are not established.",
-      "confidence": 0.8
+      "confidence": 0.8,
+      "input_hash": "bd86e472bb539cdc1254bf6d7de8c5a2b003a3cc4f657338b50923339cd96693"
     },
     {
       "id": "devpost:memory-anchor",
@@ -4024,7 +4271,8 @@
         "consumer": 0.7
       },
       "rationale": "Claude uses photographs and patient histories for reminiscence support, without supplied clinical validation or repository evidence.",
-      "confidence": 0.87
+      "confidence": 0.87,
+      "input_hash": "215cae0f28965a3847a4ace405aa55b32b88031997002b96cad5ca8a6c876a18"
     },
     {
       "id": "devpost:sightbridge",
@@ -4040,7 +4288,8 @@
         "consumer": 1
       },
       "rationale": "Voice-first image interpretation assists blind users through existing AI and OCR tooling, with no repository evidence.",
-      "confidence": 0.85
+      "confidence": 0.85,
+      "input_hash": "12e48ab022c5a82fa73da8bdffaab9c4ec4867f0c0cdb082b12ded60cb7ff408"
     },
     {
       "id": "devpost:cascade-a3ycgo",
@@ -4056,7 +4305,8 @@
         "consumer": 0.7
       },
       "rationale": "Claude-generated policy analyses feed interactive maps rather than demonstrated scientific simulations, and the repository shows no momentum.",
-      "confidence": 0.92
+      "confidence": 0.92,
+      "input_hash": "f89e5f9b2efd5b1b2f0f784638a67202bc1947f6aba89c4e383198c80294798e"
     },
     {
       "id": "devpost:outreach-bd6iyo",
@@ -4072,7 +4322,8 @@
         "consumer": 0.1
       },
       "rationale": "Maps health and social needs for policy using Claude; charitable inspiration does not establish nonprofit intent, and the repository shows no momentum.",
-      "confidence": 0.88
+      "confidence": 0.88,
+      "input_hash": "0b117166333aa248ad5cbf01affc81951c3c87f9425f352a439568f59b240df5"
     },
     {
       "id": "devpost:mindtrace-ai",
@@ -4088,7 +4339,8 @@
         "consumer": 1
       },
       "rationale": "Claude-powered browsing insights target student focus and burnout, but no repository evidence or business model is supplied.",
-      "confidence": 0.8
+      "confidence": 0.8,
+      "input_hash": "902753c0b8fb61000925f120ded6da721cf500baca329b4cdab6eacdad13f709"
     },
     {
       "id": "devpost:bridge-ai-adviser-assistant",
@@ -4104,7 +4356,8 @@
         "consumer": 0
       },
       "rationale": "Automates compliance reports for financial advisers with standard APIs; the repository has no stars or post-event commits.",
-      "confidence": 0.95
+      "confidence": 0.95,
+      "input_hash": "d602878ebb5bc1885c4864c348708c5f2296f6393cae48006008112cada0b0c7"
     },
     {
       "id": "devpost:sharkbyte-8v5m1c",
@@ -4120,7 +4373,8 @@
         "consumer": 0.5
       },
       "rationale": "Combines NFC readers, ESP32 hardware and mechanical feedback for campus attendance, with no repository momentum evidence.",
-      "confidence": 0.86
+      "confidence": 0.86,
+      "input_hash": "eb4e6232bc0ee824b3848e801f0bf678565e38a5c2bca09b29bc162d1cbd16b1"
     },
     {
       "id": "devpost:focus-field",
@@ -4136,7 +4390,8 @@
         "consumer": 1
       },
       "rationale": "BLE and Arduino hardware support location-based phone locking; an AI stack tag and a dead repository provide limited further evidence.",
-      "confidence": 0.75
+      "confidence": 0.75,
+      "input_hash": "35c98eda5a503b55cf6975925f6a617ccbceb011e2d7fb9847b1fb74f04a8ddf"
     },
     {
       "id": "devpost:unibin",
@@ -4152,7 +4407,8 @@
         "consumer": 0.35
       },
       "rationale": "Camera-based waste classification drives motorized sorting and fill sensors, but one star and no follow-up commits indicate little momentum.",
-      "confidence": 0.92
+      "confidence": 0.92,
+      "input_hash": "e1e522f465a219f4c3f87cb2250b46ae3e6dd51f732dfd23401738c8de85be10"
     },
     {
       "id": "devpost:epsilon-delta",
@@ -4168,7 +4424,8 @@
         "consumer": 1
       },
       "rationale": "Personalized maths tutoring combines Claude, Manim and voice APIs, with one repository star and no post-event commits.",
-      "confidence": 0.9
+      "confidence": 0.9,
+      "input_hash": "e867f5c5157376169e5ecce16181d43b00ca10d60188ddd988f16cb664949e64"
     },
     {
       "id": "devpost:studyquest-n67wh4",
@@ -4184,7 +4441,8 @@
         "consumer": 1
       },
       "rationale": "AI lessons reward students with companion-game resources; one post-event commit provides only slight public momentum.",
-      "confidence": 0.91
+      "confidence": 0.91,
+      "input_hash": "def03b585ed10f3f93397b60c4b1f17e72626b3586f889311630ae25b5ff2be9"
     },
     {
       "id": "devpost:studyarena",
@@ -4200,7 +4458,8 @@
         "consumer": 1
       },
       "rationale": "Combines AI study verification and prediction-market mechanics, though real-money finance is unclear and the repository shows no momentum.",
-      "confidence": 0.83
+      "confidence": 0.83,
+      "input_hash": "fa30fd1b021dc802318f9d71ac5b5dc54c1bcd758a2340fe2401362e0052b6e4"
     },
     {
       "id": "devpost:friendunity",
@@ -4216,7 +4475,8 @@
         "consumer": 1
       },
       "rationale": "Social study feeds and live quizzes complement existing AI tutoring, with no stars or post-event repository activity.",
-      "confidence": 0.85
+      "confidence": 0.85,
+      "input_hash": "92787c0d27e05e95107a57ad6875a7182b6a94cd8b45c73480e1366f49272f14"
     },
     {
       "id": "devpost:slao",
@@ -4232,7 +4492,8 @@
         "consumer": 0.9
       },
       "rationale": "Provides homeowners retrofit feasibility and ROI estimates from public data, with no explicit business model or repository momentum.",
-      "confidence": 0.85
+      "confidence": 0.85,
+      "input_hash": "b77b698b65ec3ec64b58c4dcb929979834accca5bbc9bdc7683c18b9cb241b23"
     },
     {
       "id": "devpost:cityzenith",
@@ -4248,7 +4509,8 @@
         "consumer": 0.05
       },
       "rationale": "Targets developers with AI planning appraisals and councils with spatial intelligence, but no repository evidence supports momentum.",
-      "confidence": 0.9
+      "confidence": 0.9,
+      "input_hash": "2b3fde668c0e53c03e722df5bd184c93ce02ae1333054bbff110c200ef51a8e4"
     },
     {
       "id": "devpost:aurea-ai-powered-residential-insurance-underwriting",
@@ -4264,7 +4526,8 @@
         "consumer": 0
       },
       "rationale": "Agent-based insurance underwriting explicitly serves insurers, while its zero-star repository has no post-event commits.",
-      "confidence": 0.95
+      "confidence": 0.95,
+      "input_hash": "1e3a6ef31a90578abfa4075bba092e95cee17d620863a2018bd0440f2338aef2"
     },
     {
       "id": "devpost:zonary",
@@ -4280,7 +4543,8 @@
         "consumer": 0
       },
       "rationale": "Planning intelligence explicitly helps SMEs choose expansion locations; Gemini is listed, but repository momentum is absent.",
-      "confidence": 0.88
+      "confidence": 0.88,
+      "input_hash": "8890e884fe8007eb8f5bdc148eb4595977bde4e30acbef2e9da43ee45d62f9a7"
     },
     {
       "id": "devpost:grid-38zo0l",
@@ -4296,7 +4560,8 @@
         "consumer": 0
       },
       "rationale": "Simulates grid stress and infrastructure scenarios with sustainability metrics, though engineering rigor and repository momentum are unverified.",
-      "confidence": 0.8
+      "confidence": 0.8,
+      "input_hash": "1fb60a75579081916c7486e9c5dcedbe57d4d06f1b03cf04cc0b751666050e15"
     },
     {
       "id": "devpost:hack-seek",
@@ -4312,7 +4577,8 @@
         "consumer": 1
       },
       "rationale": "Offers real-time London hide-and-seek gameplay; three repository stars without post-event commits show minimal momentum.",
-      "confidence": 0.93
+      "confidence": 0.93,
+      "input_hash": "7019008bc6fdc0e5fa9fa85f7004341bb1e28d011953d771ce9de7505dba8320"
     },
     {
       "id": "devpost:orbitguard",
@@ -4328,7 +4594,8 @@
         "consumer": 0
       },
       "rationale": "Targets satellite operators with orbital conjunction analysis and avoidance planning, supported by six follow-up commits but only one star.",
-      "confidence": 0.9
+      "confidence": 0.9,
+      "input_hash": "9fe10e8230571feee10d1b84058eda970450bd86559abe547604b95c0d1b5789"
     },
     {
       "id": "devpost:panikbot",
@@ -4344,7 +4611,8 @@
         "consumer": 0.95
       },
       "rationale": "Uses Gemini and retrieval to turn Discord study conversations into guidance, with one star and no follow-up commits.",
-      "confidence": 0.93
+      "confidence": 0.93,
+      "input_hash": "5c4fc61d8e67e5d7a9faa3e16ba07f9cf0ce59b47ceece92a3ea170beacc861b"
     },
     {
       "id": "devpost:my-stardust",
@@ -4360,7 +4628,8 @@
         "consumer": 1
       },
       "rationale": "Describes a teach-aloud study companion with Google AI tooling; surveys and unrelated subscribers do not add to its minimal repository momentum.",
-      "confidence": 0.76
+      "confidence": 0.76,
+      "input_hash": "daefda18b41cebaf37e0e95234038e7c95e9cf2aa717991ba91161839fad3efe"
     },
     {
       "id": "devpost:carbontrade",
@@ -4376,7 +4645,8 @@
         "consumer": 0.15
       },
       "rationale": "Proposes an AI-scored carbon marketplace for farmers and buyers, but verification novelty and public repository momentum are unsupported.",
-      "confidence": 0.86
+      "confidence": 0.86,
+      "input_hash": "23aedd0058c70fb18ccbf8d554736acff32005c0a476b966665263c05bc9f26f"
     },
     {
       "id": "devpost:reeltrust",
@@ -4392,7 +4662,8 @@
         "consumer": 1
       },
       "rationale": "Integrates physiological liveness checks and blockchain authentication for videos; two stars do not substantiate detection performance or momentum.",
-      "confidence": 0.84
+      "confidence": 0.84,
+      "input_hash": "7c713c91cc0e8d28b1744ff3d18858c3b49bedc45187fe0957cd59809fa55ee2"
     },
     {
       "id": "devpost:veryfi",
@@ -4408,7 +4679,8 @@
         "consumer": 1
       },
       "rationale": "Uses AI to assess online content credibility through a web app and extension, with two follow-up commits and one star.",
-      "confidence": 0.88
+      "confidence": 0.88,
+      "input_hash": "5f6b7de90a1c542032e26ff62f4084dcf732c44ef973bf5daccbd398b8ef5885"
     },
     {
       "id": "devpost:mak-g",
@@ -4424,7 +4696,8 @@
         "consumer": 1
       },
       "rationale": "Raspberry Pi vision monitors posture and phone use with physical alerts, while repository activity remains minimal.",
-      "confidence": 0.92
+      "confidence": 0.92,
+      "input_hash": "f2b7ed5abf4ce6c23e053032d5d992d5a7371f4d40dadf5511879852ea01633f"
     },
     {
       "id": "devpost:pocket-desktop-unibuddy",
@@ -4440,7 +4713,8 @@
         "consumer": 1
       },
       "rationale": "An Arduino desktop pet gamifies Pomodoro sessions and rest, with one star and no post-event commits.",
-      "confidence": 0.92
+      "confidence": 0.92,
+      "input_hash": "3b2664698a8bc871d6a127291c889ab0c1c98577d1bd2e2bddc16c40f5e0552c"
     },
     {
       "id": "devpost:meridian-ka0p2j",
@@ -4456,7 +4730,8 @@
         "consumer": 0.7
       },
       "rationale": "Explicitly supports homeowners and developers with approval predictions and renovation ROI, but dataset scale and repository momentum are unverified.",
-      "confidence": 0.84
+      "confidence": 0.84,
+      "input_hash": "312bf4db72cc7a0fca14b9a739d20d32775d297ef2515cce5e8e48b4bb016bf2"
     },
     {
       "id": "devpost:lux-wfevci",
@@ -4472,7 +4747,8 @@
         "consumer": 1
       },
       "rationale": "Combines gesture tracking, Arduino feedback and AI-assisted revision games, with no stars or post-event repository commits.",
-      "confidence": 0.86
+      "confidence": 0.86,
+      "input_hash": "06d912f402939d2266cb5042b8726f109e59279e92f29576a2a3173cff1cd57c"
     },
     {
       "id": "devpost:party-detector",
@@ -4488,7 +4764,8 @@
         "consumer": 0.1
       },
       "rationale": "ESP32 sound sensing triggers dorm-security alerts through threshold logic, not AI, and no repository evidence is supplied.",
-      "confidence": 0.92
+      "confidence": 0.92,
+      "input_hash": "fd0dced8412129c2710c7ec43a47507444d901312371b2a7904255b0e1b79df4"
     },
     {
       "id": "devpost:greystone",
@@ -4504,7 +4781,8 @@
         "consumer": 0.1
       },
       "rationale": "Aggregates location signals for real-estate investment decisions, but model details and repository activity metrics are missing.",
-      "confidence": 0.78
+      "confidence": 0.78,
+      "input_hash": "98f29da6879e1dcf6ece0b020ea14de631fdd7c00780e828dba2f8e9726b452f"
     },
     {
       "id": "devpost:studypro-iqkntj",
@@ -4520,7 +4798,8 @@
         "consumer": 1
       },
       "rationale": "Claude generates flashcards and feedback from lecture materials, with no supplied repository evidence or explicit commercial intent.",
-      "confidence": 0.87
+      "confidence": 0.87,
+      "input_hash": "47f1e6ec6310fbb4d55f720cfb5dda9f06907447295a5ac921a83fd4b69beab0"
     },
     {
       "id": "devpost:lena-wuq6fx",
@@ -4536,7 +4815,8 @@
         "consumer": 1
       },
       "rationale": "Integrates student timetables, deadlines and note-grounded AI tutoring; the dead repository lacks activity metrics.",
-      "confidence": 0.85
+      "confidence": 0.85,
+      "input_hash": "de486f405970b6b0cc371f975e9cb05761e322a93d70e73ad1ab4be3b4051f51"
     },
     {
       "id": "devpost:aegisai-classroom",
@@ -4552,7 +4832,8 @@
         "consumer": 0.1
       },
       "rationale": "Combines face recognition, head-pose estimation and environmental sensors for classrooms, without repository evidence or validated engagement accuracy.",
-      "confidence": 0.85
+      "confidence": 0.85,
+      "input_hash": "baa529bd62dcb512a6fb49350bf27ced88653dc23d18cd1af9eebc772ba28087"
     },
     {
       "id": "devpost:unherit",
@@ -4568,7 +4849,8 @@
         "consumer": 1
       },
       "rationale": "Proposes exposing children's digital shadow profiles using AI APIs, but deletion capabilities and repository momentum are not demonstrated.",
-      "confidence": 0.7
+      "confidence": 0.7,
+      "input_hash": "930b5271a8c49ffe65ed91b82d0b597c757e7ec1a07a33734289ad17fbc7ce18"
     },
     {
       "id": "devpost:spoton-3um1eq",
@@ -4584,7 +4866,8 @@
         "consumer": 0.8
       },
       "rationale": "Tracks doorway traffic to show live study-space occupancy using ESP hardware, with no supplied repository evidence.",
-      "confidence": 0.85
+      "confidence": 0.85,
+      "input_hash": "a93e69e7a372469846a0178200a4b996cbb348ad045d7bfb5b40b7f232245b5c"
     },
     {
       "id": "devpost:read-meet",
@@ -4600,7 +4883,8 @@
         "consumer": 1
       },
       "rationale": "Coordinates book suggestions, voting and reading meetups with Gemini tooling, showing two follow-up commits but no stars.",
-      "confidence": 0.89
+      "confidence": 0.89,
+      "input_hash": "91ae424dd4a8f0c5f9462dbfee0e78d4adc9b702b0f3d7d88eef4a392d3352c6"
     },
     {
       "id": "devpost:smart-space-3eoqfj",
@@ -4616,7 +4900,8 @@
         "consumer": 0.7
       },
       "rationale": "PIR sensors and ESP32 devices release unused study bookings, while zero stars and follow-up commits indicate no public momentum.",
-      "confidence": 0.93
+      "confidence": 0.93,
+      "input_hash": "e9f7da1af6c430f31e8353c23efe16a69012127e57bd7588fb00a9892ed2aa63"
     },
     {
       "id": "devpost:aura-l1egao",
@@ -4632,7 +4917,8 @@
         "consumer": 1
       },
       "rationale": "Gemini tutoring and voice briefings support student task planning, with two post-event commits and no stars.",
-      "confidence": 0.93
+      "confidence": 0.93,
+      "input_hash": "a74f206195aa3f849662531b6e94b81c93d287c78aaa0cfe7538b72e4c7c8631"
     },
     {
       "id": "devpost:iqmulate-ai",
@@ -4648,7 +4934,8 @@
         "consumer": 1
       },
       "rationale": "Uses AI to diagnose study weaknesses and organize practice from uploaded materials, with one star and no follow-up commits.",
-      "confidence": 0.9
+      "confidence": 0.9,
+      "input_hash": "56f209a28abe0b241b8e3bd7fcedd030a5063a1d97b9905f1d3cece2bc436e4a"
     },
     {
       "id": "devpost:siteline",
@@ -4664,7 +4951,8 @@
         "consumer": 0
       },
       "rationale": "Ranks councils for property developers using planning statistics and a claimed neural network, without repository or model-validation evidence.",
-      "confidence": 0.85
+      "confidence": 0.85,
+      "input_hash": "7994160bee3c056dd5580d9f4f75af9c134b7e6f68d89b514534484d5c421cce"
     },
     {
       "id": "devpost:unimap",
@@ -4680,7 +4968,8 @@
         "consumer": 1
       },
       "rationale": "Generates course knowledge maps and quizzes using DiscoverUni and Gemini, but zero stars and follow-up commits indicate negligible momentum.",
-      "confidence": 0.86
+      "confidence": 0.86,
+      "input_hash": "01c3b9c4dcbaa2eb2027e1baab9197c8f45ccfd1b68328b172c3e4d7ec39f23b"
     },
     {
       "id": "devpost:region-match",
@@ -4696,7 +4985,8 @@
         "consumer": 0
       },
       "rationale": "A trained model ranks business locations using regional economic indicators, though model novelty is unclear and repository momentum is absent.",
-      "confidence": 0.88
+      "confidence": 0.88,
+      "input_hash": "f69d21b2fcae0ef1f6361d8a15477fb3ff9e1931186fa351d967d52814ce84e4"
     },
     {
       "id": "devpost:neuro-orchestra",
@@ -4712,7 +5002,8 @@
         "consumer": 0
       },
       "rationale": "Proposes campus automation through physical edge agents and sensors, but implementation depth and public momentum remain unverified.",
-      "confidence": 0.73
+      "confidence": 0.73,
+      "input_hash": "9fe82f335ff38501f5b6fab27ad035098dee12ff932b2c5ee87331d64d5fa43d"
     },
     {
       "id": "devpost:knowunity",
@@ -4728,7 +5019,8 @@
         "consumer": 1
       },
       "rationale": "Connects university calendars to AI warm-up quizzes and study support, with a brief description and no repository evidence.",
-      "confidence": 0.8
+      "confidence": 0.8,
+      "input_hash": "68cbaa51b275ab95f2cc53add7548803a526820b25b482ace9ae3868c5de3262"
     },
     {
       "id": "devpost:pengwin-06jx2v",
@@ -4744,7 +5036,8 @@
         "consumer": 1
       },
       "rationale": "Combines a phone camera and ultrasonic sensor to watch belongings, though AI implementation is unclear and repository momentum is minimal.",
-      "confidence": 0.81
+      "confidence": 0.81,
+      "input_hash": "af8ed3b1df053913c1b9410820ecf99a725f3f629082c9f8dd0acc715a69bed0"
     },
     {
       "id": "devpost:the-golden-years",
@@ -4760,7 +5053,8 @@
         "consumer": 1
       },
       "rationale": "Uses journal sentiment and shared interests to connect retirees, but charitable status and repository momentum are not established.",
-      "confidence": 0.8
+      "confidence": 0.8,
+      "input_hash": "690f88324a6bef6d3958a5f5002932037d6df6a5fb38c5f6a75d613a6d8baaa2"
     },
     {
       "id": "devpost:the-desk-pet-that-holds-you-accountable-for-doomscrilling",
@@ -4776,7 +5070,8 @@
         "consumer": 1
       },
       "rationale": "An Arduino-based desk pet rewards productive habits, with limited implementation detail and no repository evidence.",
-      "confidence": 0.77
+      "confidence": 0.77,
+      "input_hash": "6d36ed8a5330fe32547c3dd0860652d29d65e8ebc7214b41ef865e5efa08ee05"
     },
     {
       "id": "devpost:sentient-coach",
@@ -4792,7 +5087,8 @@
         "consumer": 1
       },
       "rationale": "Uses Gemini webcam analysis and voice APIs to adapt tutoring, without novel emotion-recognition research or repository evidence.",
-      "confidence": 0.88
+      "confidence": 0.88,
+      "input_hash": "5ea9fe5055f65f43b5dbdb311a0503be4e9fd90eaa97bc2c63f35be6d19c5254"
     },
     {
       "id": "devpost:propflow-41l6vy",
@@ -4808,7 +5104,8 @@
         "consumer": 0.15
       },
       "rationale": "Scores retrofit priorities for councils, landlords and agents using EPC and property data, with no repository evidence and limited AI implementation detail.",
-      "confidence": 0.84
+      "confidence": 0.84,
+      "input_hash": "fab8b4eb9fdeb11bb2fb740932590636c99f6ff54e102909c2a617d50456fabb"
     },
     {
       "id": "devpost:radius-bf1s8o",
@@ -4824,7 +5121,8 @@
         "consumer": 1
       },
       "rationale": "A browser extension analyzes news diversity and supplies Gemini recommendations, while its repository shows no stars or follow-up commits.",
-      "confidence": 0.9
+      "confidence": 0.9,
+      "input_hash": "d2f5685a74fec03a3dcd11be98df67e3e2b1b4b9fd57f7e5efb8b030c2051ec7"
     },
     {
       "id": "devpost:cognilink",
@@ -4840,7 +5138,8 @@
         "consumer": 1
       },
       "rationale": "Uses semantic linking and graph visualization to organize lecture notes, with no evidence of research novelty or repository momentum.",
-      "confidence": 0.86
+      "confidence": 0.86,
+      "input_hash": "bc92bcbab4a458676b1b1aa125e5f372d228365afd1b8cd600e5526f9876995c"
     },
     {
       "id": "devpost:thermoscout",
@@ -4856,7 +5155,8 @@
         "consumer": 0
       },
       "rationale": "An autonomous robot maps indoor thermal conditions for energy-waste detection, but two stars and no follow-up commits show little momentum.",
-      "confidence": 0.89
+      "confidence": 0.89,
+      "input_hash": "104ff1db00704a2f8854bef2ee46a1e4b5c32bd3116760183527429971ff04fb"
     }
   ]
 }

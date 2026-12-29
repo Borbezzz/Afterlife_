@@ -40,7 +40,13 @@ class CachedClient:
             time.sleep(wait)
         for attempt in range(3):
             self._last = time.monotonic()
-            resp = self._http.get(url, headers=headers)
+            try:
+                resp = self._http.get(url, headers=headers)
+            except httpx.RequestError as exc:
+                if attempt == 2:
+                    raise FetchError(f"Network error fetching {url}") from exc
+                time.sleep(2 ** (attempt + 1))
+                continue
             if resp.status_code == 429 or resp.status_code >= 500:
                 time.sleep(2 ** (attempt + 1))
                 continue
@@ -56,4 +62,7 @@ class CachedClient:
         return self._get(url, None, "html", max_age)
 
     def json(self, url: str, headers: dict | None = None, max_age: float | None = None):
-        return json.loads(self._get(url, {"Accept": "application/json", **(headers or {})}, "json", max_age))
+        try:
+            return json.loads(self._get(url, {"Accept": "application/json", **(headers or {})}, "json", max_age))
+        except json.JSONDecodeError as exc:
+            raise FetchError(f"Invalid JSON from {url}") from exc

@@ -6,7 +6,7 @@ See the [repository README](../README.md) for the product overview, environment 
 
 ## Development
 
-From this directory, using Node.js 22.18 or newer:
+Use Node.js 22.18 or newer. From this directory, run
 
 ```sh
 npm ci
@@ -14,7 +14,7 @@ cp .env.local.example .env.local
 npm run dev
 ```
 
-Open [localhost:3000](http://localhost:3000). The home route redirects to `/explore`. The bundled archive in `../data/` works without credentials; optional service configuration is documented in [`.env.local.example`](.env.local.example).
+Open [localhost:3000](http://localhost:3000). The home route redirects to `/explore`. The bundled archive in `../data/` works without credentials. Optional service configuration is documented in [`.env.local.example`](.env.local.example).
 
 ## Production build
 
@@ -23,7 +23,7 @@ npm run build
 AFTERLIFE_LOCAL_MODE=1 npm run start -- --hostname 127.0.0.1
 ```
 
-`AFTERLIFE_LOCAL_MODE=1` is for a loopback production server. Keep it unset on public hosts. Local workspace APIs require same-origin loopback requests; public interactive workflows need authenticated, owner-scoped persistence before being enabled.
+`AFTERLIFE_LOCAL_MODE=1` is for a loopback production server. Keep it unset on public hosts. Public search, shortlists, CSV downloads and editable drafts use the read-only archive and browser state. Saving drafts, managing profiles or using paid providers requires the same-origin loopback workspace.
 
 ## Checks
 

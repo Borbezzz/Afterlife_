@@ -6,15 +6,15 @@ Selectors were checked against live pages on 22 Oct 2026.
 
 import re
 from datetime import date, datetime
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlsplit
 
 from selectolax.lexbor import LexborHTMLParser as HTMLParser
 
 from .config import LONDON_MARKERS
-from .fetch import CachedClient
+from .fetch import CachedClient, FetchError
 
 HACKATHONS_API = "https://devpost.com/api/hackathons"
-GITHUB_REPO_RE = re.compile(r"github\.com/([A-Za-z0-9_.-]+)/([A-Za-z0-9_.-]+)")
+GITHUB_REPO_RE = re.compile(r"/([A-Za-z0-9-]+)/([A-Za-z0-9_.-]+)(?:/|$)")
 GITHUB_NON_REPO_OWNERS = {"orgs", "sponsors", "topics", "features", "marketplace", "settings", "apps"}
 DAY = 24 * 3600
 
@@ -111,8 +111,14 @@ def _abs(url: str | None) -> str | None:
 
 def _github_repo(urls: list[str]) -> str | None:
     for u in urls:
-        m = GITHUB_REPO_RE.search(u)
-        if m and m.group(1).lower() not in GITHUB_NON_REPO_OWNERS:
+        try:
+            link = urlsplit(u)
+        except ValueError:
+            continue
+        if link.hostname not in {"github.com", "www.github.com"}:
+            continue
+        m = GITHUB_REPO_RE.match(link.path)
+        if m and m.group(1).lower() not in GITHUB_NON_REPO_OWNERS and m.group(2).removesuffix(".git") not in {"", ".", ".."}:
             return f"{m.group(1)}/{m.group(2).removesuffix('.git')}"
     return None
 
@@ -188,6 +194,8 @@ def parse_project(html: str, url: str) -> dict:
 
 def scrape_project(client: CachedClient, entry: dict, event: dict) -> dict:
     project = parse_project(client.html(entry["url"]), entry["url"])
+    if not project["description"] and not project["tagline"] and not project["team"] and not project["built_with"]:
+        raise FetchError("No project details found")
     prizes = [
         p
         for s in project["submissions"]

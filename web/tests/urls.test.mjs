@@ -16,3 +16,11 @@ test("GitHub profile links cannot add paths, query strings or credentials", () =
     assert.equal(githubProfileUrl(value), null);
   }
 });
+
+test("GitHub readouts distinguish zero from missing data and require a valid last push", async () => {
+  const { parseActivity } = await import("../lib/github-activity.ts");
+  const source = { full_name: "owner/name", stargazers_count: 0, pushed_at: null, archived: false };
+  assert.deepEqual(parseActivity(source), {repository:"owner/name", stars:0, pushedAt:null, archived:false});
+  assert.throws(() => parseActivity({ ...source, stargazers_count: undefined }), /incomplete/);
+  assert.throws(() => parseActivity({ ...source, pushed_at: "unknown" }), /incomplete/);
+});

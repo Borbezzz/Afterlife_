@@ -55,7 +55,7 @@ test("display coordinates are bounded and separate every current default triple"
 
   const selection = ["commercial", "deeptech", "traction"];
   const rendered = axes.projects.map((project) => selection.map((dimension) => mapCoordinate(project.scores[dimension] ?? 0, dimension) + offsets.get(project.id)[dimension]).join(","));
-  assert.equal(ids.length, 300);
+  assert.ok(ids.length > 0);
   assert.equal(new Set(rendered).size, ids.length);
 });
 

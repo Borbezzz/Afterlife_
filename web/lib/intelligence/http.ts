@@ -6,7 +6,7 @@ export function jsonError(error: unknown, status = 400) { return NextResponse.js
 
 export function searchWarning(retrieval: RetrievalStatus, mode?: IntelligenceMode) {
   const warnings: string[] = [];
-  if (retrieval.status !== "used" || retrieval.indexing?.state === "processing" || retrieval.indexing?.state === "failed") warnings.push(retrieval.message);
-  if (mode === "local") warnings.push("AI summary is unavailable; showing an archive summary.");
+  if ((retrieval.status !== "used" && retrieval.status !== "not_configured") || retrieval.indexing?.state === "processing" || retrieval.indexing?.state === "failed") warnings.push(retrieval.message);
+  if (mode === "local" && process.env.OPENAI_API_KEY) warnings.push("AI summary is unavailable; showing an archive summary.");
   return warnings.length ? warnings.join(" ") : undefined;
 }

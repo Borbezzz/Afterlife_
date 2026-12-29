@@ -1,3 +1,6 @@
+import { Suspense } from "react";
+import { workspaceForPage } from "@/lib/workspace";
+import { popularTechnologies } from "@/lib/topics";
 import type { Metadata } from "next";
 
 import { BeforeYouBuildClient } from "@/components/discovery/before-you-build-client";
@@ -10,5 +13,12 @@ export const metadata: Metadata = pageMetadata({
 });
 
 export default function Page() {
-  return <section className="mx-auto w-full max-w-6xl px-4 py-7"><BeforeYouBuildClient /></section>;
+  return <section className="mx-auto w-full max-w-[76rem] px-4 py-8 sm:px-5">
+    <Suspense fallback={<p role="status">Loading the archive…</p>}><Discovery /></Suspense>
+  </section>;
+}
+
+async function Discovery() {
+  const [local, topics] = await Promise.all([workspaceForPage(), popularTechnologies()]);
+  return <BeforeYouBuildClient local={local} topics={topics} />;
 }

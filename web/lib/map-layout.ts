@@ -67,26 +67,34 @@ export function buildMapPositions(projects: MapProjectScores[], dimensions: { x:
   });
   offsets.forEach(clampOffset);
 
+  // Pack signed grid coordinates in a 3D grid with enough room for both
+  // the largest legal offset and one neighbouring cell in each direction.
+  const targetDistance = MAP_MIN_NODE_DISTANCE + 2;
+  const span = 2 * Math.ceil((MAP_HALF_EXTENT + MAP_POSITION_RADIUS) / targetDistance) + 3;
+  const cellId = (x: number, y: number, z: number) => (x * span + y) * span + z;
   // Project pairs apart until the dense source clusters have room to click,
   // while a light anchor spring keeps each point close to its evidence scores.
-  const targetDistance = MAP_MIN_NODE_DISTANCE + 2;
   for (let iteration = 0; iteration < 640; iteration += 1) {
     const positions = anchors.map((anchor, index) => anchor.map((value, axis) => value + offsets[index][axis]));
-    const cells = new Map<string, number[]>();
+    const cells = new Map<number, number[]>();
     positions.forEach((point, index) => {
-      const key = point.map((value) => Math.floor(value / targetDistance)).join(":");
+      const [x, y, z] = point.map((value) => Math.floor(value / targetDistance));
+      const key = cellId(x, y, z);
       const members = cells.get(key);
       if (members) members.push(index);
       else cells.set(key, [index]);
     });
+    let nearest = Infinity;
     for (let first = 0; first < ordered.length; first += 1) {
       const [cx, cy, cz] = positions[first].map((value) => Math.floor(value / targetDistance));
       for (let dx = -1; dx <= 1; dx += 1) for (let dy = -1; dy <= 1; dy += 1) for (let dz = -1; dz <= 1; dz += 1) {
-        const candidates = cells.get(`${cx + dx}:${cy + dy}:${cz + dz}`) ?? [];
+        const candidates = cells.get(cellId(cx + dx, cy + dy, cz + dz));
+        if (!candidates) continue;
         for (const second of candidates) {
           if (second <= first) continue;
           const delta = positions[first].map((value, axis) => value - positions[second][axis]);
           let distance = Math.hypot(...delta);
+          nearest = Math.min(nearest, distance);
           if (distance >= targetDistance) continue;
           if (distance < 1e-6) {
             const direction = axes.map((axis) => (stableHash(`${ordered[first].id}\0${ordered[second].id}\0${axis}`) / 0xffffffff) * 2 - 1);
@@ -104,6 +112,14 @@ export function buildMapPositions(projects: MapProjectScores[], dimensions: { x:
           clampOffset(offsets[second], second);
         }
       }
+    }
+    // Once every pair is clickable, keep the already measured positions.
+    if (nearest >= MAP_MIN_NODE_DISTANCE + 1) {
+      return new Map(ordered.map((project, index) => {
+        const [x, y, z] = positions[index];
+        const [ax, ay, az] = anchors[index];
+        return [project.id, { x, y, z, anchor: { x: ax, y: ay, z: az }, offset: { x: x - ax, y: y - ay, z: z - az } }];
+      }));
     }
     for (let index = 0; index < ordered.length; index += 1) {
       const offset = offsets[index];
