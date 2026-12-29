@@ -25,13 +25,18 @@ def _read() -> dict:
 
 def _write(dataset: dict):
     PROJECTS_JSON.parent.mkdir(parents=True, exist_ok=True)
-    PROJECTS_JSON.write_text(json.dumps(dataset, indent=2, ensure_ascii=False))
+    temporary = PROJECTS_JSON.with_suffix(".json.tmp")
+    temporary.write_text(json.dumps(dataset, indent=2, ensure_ascii=False))
+    temporary.replace(PROJECTS_JSON)
 
 
 def cmd_scrape(args):
     client = CachedClient(refresh=args.refresh)
-    existing = {p["id"]: p for p in _read()["projects"]} if PROJECTS_JSON.exists() and not args.refresh else {}
-    events, projects, failures = [], dict(existing), 0
+    previous = _read() if PROJECTS_JSON.exists() else {"projects": [], "events": []}
+    existing = {p["id"]: p for p in previous["projects"]}
+    # A refresh limits the number fetched, never the number retained. Keep
+    # historical records when a gallery disappears or a page fetch fails.
+    events, projects, failures = [], {} if args.refresh else dict(existing), 0
 
     for event in devpost.list_london_hackathons(client, max_pages=args.max_hackathon_pages):
         if len(events) >= args.max_hackathons or len(projects) >= args.max_projects:
@@ -45,12 +50,19 @@ def cmd_scrape(args):
                 if pid in projects:
                     continue
                 try:
-                    projects[pid] = devpost.scrape_project(client, entry, event)
+                    project = devpost.scrape_project(client, entry, event)
+                    old = existing.get(pid)
+                    if old and project.get("github_repo") and project["github_repo"] == old.get("github_repo") and old.get("event_id") == event["id"]:
+                        for key in ("liveness", "liveness_reason", "gh_stars", "gh_pushed_at", "gh_commits_after_event"):
+                            if key in old:
+                                project[key] = old[key]
+                    projects[pid] = project
                     count += 1
                 except FetchError as e:
                     failures += 1
                     log_run("ingest.devpost.project", "failed", {"url": entry["url"]}, error=str(e))
         except FetchError as e:
+            failures += 1
             log_run("ingest.devpost.gallery", "failed", {"event": event["title"]}, error=str(e))
         print(f"  {event['title']:<50} {count:>3} projects", file=sys.stderr)
         if count or any(p.get("event_id") == event["id"] for p in projects.values()):
@@ -60,20 +72,22 @@ def cmd_scrape(args):
 
     # Keep events from earlier runs that still have projects.
     if existing:
-        prior = {e["id"]: e for e in _read()["events"]}
+        prior = {e["id"]: e for e in previous["events"]}
         known = {e["id"] for e in events}
         events += [e for eid, e in prior.items() if eid not in known]
 
+    refreshed = len(projects) if args.refresh else len(projects) - len(existing)
+    projects = {**projects, **{key: value for key, value in existing.items() if key not in projects}}
     dataset = {"events": events, "projects": list(projects.values())}
     _write(dataset)
-    status = "ok" if failures == 0 else "partial"
-    summary = {"events": len(events), "projects": len(projects), "failed_pages": failures}
+    status = "ok" if failures == 0 and (refreshed or not args.refresh) else "partial"
+    summary = {"events": len(events), "projects": len(projects), "fetched_projects": refreshed, "failed_pages": failures}
     log_run("ingest.devpost", status, {k: v for k, v in vars(args).items() if k != "func"}, summary)
     print(json.dumps(summary))
 
 
 def cmd_enrich(args):
-    client = CachedClient(min_interval=0.2 if github.GITHUB_TOKEN else 1.0)
+    client = CachedClient(min_interval=0.2 if github.GITHUB_TOKEN else 1.0, refresh=args.refresh)
     dataset = _read()
     events = {e["id"]: e for e in dataset["events"]}
     counts, status = {}, "ok"

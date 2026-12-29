@@ -40,9 +40,9 @@ before(async () => {
   await mkdir(path.join(root, "web"));
   process.chdir(path.join(root, "web"));
   await writeFile(path.join(root, "fixtures.mjs"), `export const state={projects:[],profiles:[],logs:[]}; export async function getProjects(){return state.projects}; export async function getLocalProfiles(){return state.profiles}; export async function logLocalRun(value){state.logs.push(value)}; export async function getAxesSnapshot(){return {byProject:{}}};`);
-  for (const name of ["records", "cognee", "visibility", "intelligence"]) {
+  for (const name of ["records", "urls", "drafting", "cognee", "visibility", "intelligence"]) {
     let source = (await readFile(path.join(webRoot, `lib/${name}.ts`), "utf8")).replace(/^import ["']server-only["'];\s*$/m, "");
-    source = source.replaceAll('"@/lib/data"', '"./fixtures.mjs"').replaceAll('"@/lib/axes"', '"./fixtures.mjs"').replaceAll('"@/lib/local-store"', '"./fixtures.mjs"').replaceAll('"@/lib/visibility"', '"./visibility.mjs"').replaceAll('"@/lib/cognee"', '"./cognee.mjs"').replaceAll('"@/lib/records"', '"./records.mjs"');
+    source = source.replaceAll('"@/lib/urls"', '"./urls.mjs"').replaceAll('"@/lib/drafting"', '"./drafting.mjs"').replaceAll('"@/lib/data"', '"./fixtures.mjs"').replaceAll('"@/lib/axes"', '"./fixtures.mjs"').replaceAll('"@/lib/local-store"', '"./fixtures.mjs"').replaceAll('"@/lib/visibility"', '"./visibility.mjs"').replaceAll('"@/lib/cognee"', '"./cognee.mjs"').replaceAll('"@/lib/records"', '"./records.mjs"');
     const { outputText, diagnostics } = ts.transpileModule(source, { compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }, reportDiagnostics: true });
     assert.deepEqual(diagnostics ?? [], []);
     await writeFile(path.join(root, `${name}.mjs`), outputText);
@@ -290,7 +290,48 @@ test("unsupported progress endpoints remain nonfatal and cache unknown readiness
 test("introduction lookup handles encoded identifiers and malformed percent input without selecting another project", async () => {
   reset();
   fixtures.state.projects = [project("foo/bar"), project("foo%2Fbar")];
-  const draft = await intelligence.draftIntro("foo%2Fbar");
+  const draft = await intelligence.draftIntro("foo%2Fbar", undefined, "Can we talk?", "Sam");
   assert.equal(draft.projectId, "devpost:foo%2Fbar");
   await assert.rejects(intelligence.draftIntro("%broken"), /Project not found/);
+});
+
+test("public discovery skips paid providers and workspace writes, ranks actual terms and respects speaking preferences", async () => {
+  reset(); configured(); process.env.OPENAI_API_KEY = "test-key";
+  globalThis.fetch = () => { throw new Error("archive mode must not contact a provider"); };
+  fixtures.state.projects = [
+    project("winner", { title: "Rain", is_winner: true }),
+    project("new", { title: "気候", built_with: ["AI"], team: [person("visible"), person("opted-out")] }),
+  ];
+  fixtures.state.profiles = [{ personId: "opted-out", openToSpeaking: false }];
+  for (const query of ["...", "the and for", "nothing-here"]) {
+    assert.deepEqual((await intelligence.searchProjectsWithStatus(query, 5, undefined, "archive")).results, []);
+  }
+  for (const query of ["AI", "気候", "AI AI"]) {
+    const { results } = await intelligence.searchProjectsWithStatus(query, 5, undefined, "archive");
+    assert.deepEqual(results.map((result) => result.project.id), ["devpost:new"]);
+  }
+  const speakers = await intelligence.findSpeakersWithStatus("AI", 5, "archive");
+  assert.deepEqual(speakers.candidates.map((candidate) => candidate.person.id), ["visible"]);
+  assert.deepEqual(fixtures.state.logs, []);
+});
+
+test("drafts use the requested sender, context and recipient, never the first team member by default", async () => {
+  reset();
+  fixtures.state.projects = [project("alpha", { team: [person("first"), person("second", { name: "Rae" })] })];
+  const draft = await intelligence.draftIntro("alpha", "second", "I want to compare our findings.", "Sam");
+  assert.equal(draft.personName, "Rae");
+  assert.match(draft.body, /Sam/);
+  assert.match(draft.body, /compare our findings/);
+  assert.equal((await intelligence.draftIntro("alpha", undefined, "Can we talk?", "Sam")).personName, "alpha team");
+  await assert.rejects(intelligence.draftIntro("alpha", "missing", "Can we talk?", "Sam"), /unavailable/);
+  await assert.rejects(intelligence.draftIntro("alpha"), /your name/);
+});
+
+test("imported credentials and malformed repositories stay out of public evidence", async () => {
+  reset();
+  fixtures.state.projects = [project("alpha", { url: "https://user:secret@example.test/", github_repo: "owner/name?token=private" })];
+  const { results } = await intelligence.searchProjectsWithStatus("alpha", 1, undefined, "archive");
+  assert.deepEqual(results[0].evidence, []);
+  const draft = await intelligence.draftIntro("alpha", undefined, "Can we talk?", "Sam");
+  assert.deepEqual(draft.evidence, []);
 });

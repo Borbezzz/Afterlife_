@@ -1,5 +1,6 @@
+import { activityLabel } from "@/lib/activity-label";
 import Link from "next/link";
-import { ExternalLink, GitFork, Heart, Sparkles } from "lucide-react";
+import { ExternalLink, Star, Heart, Check } from "lucide-react";
 
 import { Badge } from "@/components/reui/badge";
 import { Button } from "@/components/ui/button";
@@ -34,12 +35,7 @@ export function ProjectResult({
 }) {
   const { project } = item;
   const liveness = project.liveness ?? "unknown";
-  const livenessText = {
-    alive: "Active",
-    dormant: "Dormant",
-    dead: "Archived",
-    unknown: "Not checked",
-  }[liveness];
+  const livenessText = activityLabel[liveness];
   const livenessVariant = liveness === "alive" ? "success-light" : liveness === "dead" ? "secondary" : "warning-light";
 
   return (
@@ -53,7 +49,7 @@ export function ProjectResult({
             <Badge variant={livenessVariant} size="sm" radius="full">{livenessText}</Badge>
             {project.is_winner ? <Badge variant="primary-light" size="sm" radius="full">Winner</Badge> : null}
           </div>
-          <p className="max-w-3xl text-sm leading-6 text-muted-foreground">
+          <p className="line-clamp-3 max-w-3xl text-sm leading-6 text-muted-foreground">
             {project.tagline || project.description || "No project summary was captured."}
           </p>
         </div>
@@ -62,13 +58,13 @@ export function ProjectResult({
 
       {item.reasons.length ? (
         <ul className="mt-3 space-y-1 text-sm">
-          {item.reasons.slice(0, 3).map((reason) => <li key={reason} className="flex gap-2"><Sparkles className="mt-0.5 size-3.5 shrink-0 text-primary" />{reason}</li>)}
+          {item.reasons.slice(0, 3).map((reason) => <li key={reason} className="flex gap-2"><Check className="mt-0.5 size-3.5 shrink-0 text-primary" />{reason}</li>)}
         </ul>
       ) : null}
 
       <div className="mt-3 flex flex-wrap gap-1.5">
-        {(project.domains?.length ? project.domains : project.built_with ?? []).slice(0, 5).map((tag) => <Badge key={tag} variant="outline" size="sm" radius="full">{tag}</Badge>)}
-        {project.gh_stars ? <Badge variant="outline" size="sm" radius="full"><GitFork />{project.gh_stars}</Badge> : null}
+        {(project.built_with?.length ? project.built_with : project.domains ?? []).slice(0, 5).map((tag) => <Badge key={tag} variant="outline" size="sm" radius="full">{tag}</Badge>)}
+        {project.gh_stars ? <Badge variant="outline" size="sm" radius="full"><Star />{project.gh_stars}</Badge> : null}
         {project.likes ? <Badge variant="outline" size="sm" radius="full"><Heart />{project.likes}</Badge> : null}
       </div>
 

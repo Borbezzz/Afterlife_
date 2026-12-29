@@ -16,13 +16,15 @@ function isLoopback(value: string | null) {
   return host === "localhost" || host === "127.0.0.1" || host === "::1";
 }
 
-export function localWorkspaceRequestAllowed(request: Request) {
-  if (process.env.NODE_ENV === "production" && process.env.AFTERLIFE_LOCAL_MODE !== "1") return false;
+export function localWorkspaceHost(host: string | null) {
+  return (process.env.NODE_ENV !== "production" || process.env.AFTERLIFE_LOCAL_MODE === "1") && isLoopback(host);
+}
 
+export function localWorkspaceRequestAllowed(request: Request) {
   const requestUrl = new URL(request.url);
   const forwardedHost = request.headers.get("x-forwarded-host");
   const host = forwardedHost ?? request.headers.get("host") ?? requestUrl.host;
-  if (!isLoopback(host)) return false;
+  if (!localWorkspaceHost(host)) return false;
 
   const origin = request.headers.get("origin");
   if (origin) {

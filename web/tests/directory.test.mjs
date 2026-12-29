@@ -52,3 +52,20 @@ test('a truncated or malformed log record does not hide successful runs', () => 
   assert.deepEqual(parseAgentRuns(raw).map(run => run.kind), ['second', 'first']);
   assert.deepEqual(parseAgentRuns('{"kind":{},"created_at":12}')[0], { id: 'local-0', kind: 'unknown', status: 'failed', input: null, output: null, error: null, created_at: '' });
 });
+
+test('CSV export preserves the selected builder, project and source with spreadsheet-safe quoting', async () => {
+  const { archiveCsv } = await import('../lib/export.ts');
+  const csv = archiveCsv("speakers", [{person:{name:'=Example'},projects:[{title:'Project "A"'}],reasons:['Evidence'],evidence:[{url:'https://example.com/'}]}]);
+  assert.match(csv, /"'=Example"/);
+  assert.match(csv, /"Project ""A"""/);
+  assert.match(csv, /https:\/\/example\.com/);
+});
+
+test('cached model scores expire when public project evidence changes', async () => {
+  const { axisHash } = await import('../lib/axis-source.ts');
+  const original = project('a', 'Portable reader');
+  assert.equal(axisHash(original), axisHash({...original, gh_stars:null, is_winner:false, domains:[]}));
+  assert.notEqual(axisHash(original), axisHash({...original, gh_stars:8}));
+  assert.notEqual(axisHash(original), axisHash({...original, built_with:['Python']}));
+  assert.notEqual(axisHash(original), axisHash({...original, description:'Updated text'}));
+});

@@ -36,8 +36,8 @@ const discoverSpeakers = defineTool({
 
 const createIntro = defineTool({
   name: "draft_introduction",
-  description: "Create an evidence-linked introduction draft for one archived project. This only drafts text; it never sends a message.",
-  parameters: z.object({ projectId: z.string().min(1).max(180), personId: z.string().max(180).optional(), intent: z.string().max(500).optional(), senderName: z.string().max(120).optional() }),
+  description: "Create an evidence-linked introduction draft for one archived project. Ask for the sender name and reason first. Never infer those details. This only drafts text and never sends a message.",
+  parameters: z.object({ projectId: z.string().min(1).max(180), personId: z.string().max(180).optional(), intent: z.string().min(1).max(500), senderName: z.string().min(1).max(120) }),
   execute: async ({ projectId, personId, intent, senderName }) => {
     const draft = await draftIntro(projectId, personId, intent, senderName);
     const saved = await saveLocalIntro({ id: crypto.randomUUID(), status: "draft", created_at: new Date().toISOString(), ...draft });

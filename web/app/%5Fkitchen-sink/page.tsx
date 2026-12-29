@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
 
-import PromptBar from "@/components/primitives/PromptBar";
+import { Suspense } from "react";
+import { BeforeYouBuildClient } from "@/components/discovery/before-you-build-client";
+import { workspaceForPage } from "@/lib/workspace";
+import { popularTechnologies } from "@/lib/topics";
 import { ProjectsGrid, type ProjectRow } from "@/components/kitchen-sink/projects-grid";
 import { Badge } from "@/components/reui/badge";
 import {
@@ -46,8 +49,13 @@ function Section({ title, source, panelClassName, children }: { title: string; s
   );
 }
 
-export default async function KitchenSinkPage() {
-  const [{ projects, events, source }, runs] = await Promise.all([getSnapshot(), getAgentRuns(6)]);
+export default function KitchenSinkPage() {
+  return <Suspense fallback={<h1>Kitchen sink</h1>}><Registry /></Suspense>;
+}
+
+async function Registry() {
+  const local = await workspaceForPage();
+  const [{ projects, events, source }, runs, topics] = await Promise.all([getSnapshot(), local ? getAgentRuns(6) : [], popularTechnologies()]);
   const eventTitle = new Map(events.map((e) => [e.id, e.title]));
   const rows: ProjectRow[] = projects.map((p) => ({
     id: p.id,
@@ -67,7 +75,7 @@ export default async function KitchenSinkPage() {
       <div>
         <h1 className="text-lg font-semibold">Kitchen sink</h1>
         <p className="text-sm text-muted-foreground">
-          Registry smoke test: ReUI, stock shadcn/ui and Beautiful UI on one page. Data source: {source}.
+          ReUI and shadcn/ui components with data from {source}.
         </p>
       </div>
 
@@ -88,7 +96,7 @@ export default async function KitchenSinkPage() {
         <ProjectsGrid rows={rows} />
       </Section>
 
-      <Section title="Timeline (agent_runs)" source="npx shadcn@latest add @reui/timeline">
+      {local ? <Section title="Timeline (agent_runs)" source="npx shadcn@latest add @reui/timeline">
         {runs.length === 0 ? (
           <p className="text-sm text-muted-foreground">No agent runs logged yet.</p>
         ) : (
@@ -115,7 +123,7 @@ export default async function KitchenSinkPage() {
             ))}
           </Timeline>
         )}
-      </Section>
+      </Section> : null}
 
       <Section title="Frame" source="npx shadcn@latest add @reui/frame">
         <p className="text-sm text-muted-foreground">Every section on this page is a ReUI Frame + FramePanel.</p>
@@ -148,10 +156,8 @@ export default async function KitchenSinkPage() {
         </Tabs>
       </Section>
 
-      <Section title="Prompt Bar (Beautiful UI)" source="npx shadcn@latest add @beautifui/prompt-bar" panelClassName="overflow-visible">
-        <div className="max-w-2xl pt-72">
-          <PromptBar demo={false} placeholder="Has anyone built a WhatsApp bot for community events?" />
-        </div>
+      <Section title="Archive search" source="components/discovery/before-you-build-client.tsx">
+        <BeforeYouBuildClient local={local} topics={topics} />
       </Section>
     </div>
   );

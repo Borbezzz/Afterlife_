@@ -1,3 +1,6 @@
+import { Suspense } from "react";
+import { workspaceForPage } from "@/lib/workspace";
+import { PageFrame } from "@/components/shell/page-frame";
 import type { Metadata } from "next";
 
 import { ClaimProfile } from "@/components/profile/claim-profile";
@@ -11,7 +14,15 @@ export const metadata: Metadata = pageMetadata({
   noIndex: true,
 });
 
-export default async function Page() {
+export default function Page() {
+  return <Suspense fallback={<PageFrame title="Workspace" />}><LocalPage /></Suspense>;
+}
+
+async function LocalPage() {
+  if (!await workspaceForPage()) {
+    return <PageFrame title="Local workspace only" description="Run Afterlife on localhost to access your profile preferences and operation history." />;
+  }
+
   const [people, projects] = await Promise.all([getPeople(), getProjects()]);
   const profiles = people
     .map((person) => ({
